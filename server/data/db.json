@@ -1,6 +1,3993 @@
 {
   "companies": [
     {
+      "id": "CH-CHE291486577",
+      "country": "CH",
+      "countryName": "Suisse",
+      "name": "WanderGusto GmbH",
+      "registrationNumber": "CHE-291.486.577",
+      "incorporationDate": "2026-12-04",
+      "legalForm": "Sàrl / GmbH",
+      "shareCapital": 20000,
+      "activity": "Die Gesellschaft bezweckt die Konzeption, Planung, Organisation, Koordination und Durchführung von Ausflügen, Wanderungen, Trekkingtouren, Reisen, Touren und touristischen sowie naturbezogenen Erlebnissen im In- und Ausland, für Einzelpersonen und Gruppen, sowie die Erbringung von Dienstleistungen als Reise-, Touren- und Wanderleiter, insbesondere im Bereich von Outdoor-, Berg- und Naturaktivitäten. Die Gesellschaft bezweckt ferner die Organisation und Koordination von Führungen, thematischen Ausflügen, Touren und Erlebnissen im Zusammenhang mit Natur, Landschaft, Kultur, Fauna und Flora, einschliesslich Reisen, Exkursionen und Aktivitäten mit ornithologischem Schwerpunkt sowie zur Vogel- und Wildtierbeobachtung. Die Gesellschaft kann zudem Veranstaltungen, Erlebnisse und Aktivitäten für Unternehmen, Institutionen, Vereine, Gruppen und Privatpersonen konzipieren, organisieren und durchführen, insbesondere Firmenveranstaltungen, Gruppenaktivitäten, Incentive-Veranstaltungen, Teambuilding-Anlässe sowie erlebnisorientierte Bildungs- und Gemeinschaftsprogramme, direkt oder unter Beizug von Mitarbeitenden, Guides, Begleitpersonen, Fachpersonen und Drittanbietern. Die Gesellschaft kann sämtliche mit dem Tourismus-, Ausflugs-, Wander-, Natur- und Veranstaltungsbereich zusammenhängenden oder ergänzenden Tätigkeiten ausüben sowie Beratungs-, Planungs- und Koordinationsdienstleistungen in den vorgenannten Bereichen erbringen. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen und Tochtergesellschaften errichten, sich an anderen Unternehmen beteiligen sowie Beteiligungen an Unternehmen erwerben, halten, verwalten, finanzieren und veräussern. Sie kann im In- und Ausland Grundstücke und Liegenschaften erwerben, halten, verwalten, nutzen, vermieten, verpachten und veräussern, unter Vorbehalt der gesetzlichen Bestimmungen. Die Gesellschaft kann im Übrigen alle kommerziellen, finanziellen, mobilen und immobilen Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck zusammenhängen oder geeignet sind, diesen zu fördern, sowie alle Tätigkeiten ausüben, die mit dem Gesellschaftszweck zusammenhängen oder diesem dienen.",
+      "address": "Wallstrasse 19, 4051 Basel",
+      "city": "Basel",
+      "postalCode": "4051",
+      "canton": "BS",
+      "dirigeants": [
+        {
+          "name": "Patricia Wanner-Odermatt",
+          "firstName": "Patricia",
+          "lastName": "Wanner-Odermatt",
+          "role": "Associé-Gérant (Direction)",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "FOSC / SHAB (Registre du Commerce Suisse)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:01:22.834Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Holding & Participations",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=WanderGusto%20Suisse",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Patricia%20Wanner-Odermatt%20Suisse",
+      "northDataUrl": "https://www.northdata.fr/WanderGusto%20GmbH%2C%20Basel/CHE-291.486.577",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:01:25.322Z",
+      "compliance": {
+        "status": "conditional",
+        "badge": "🟡 Éligible (KYB Renforcé)",
+        "tag": "🟡 KYB Renforcé",
+        "industry": "Holding & Gestion de Participations (Propre Compte)",
+        "color": "amber",
+        "reason": "Holding patrimoniale ou opérationnelle (sans gestion de fonds clients tiers) : nécessite l'organigramme de détention et l'identité des bénéficiaires effectifs (UBO).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 82,
+        "badge": "💱 Fort Potentiel FX (CHF/EUR/USD)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "CHF",
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Société suisse (compte principal CHF) avec flux fournisseurs/clients naturels en Zone Euro (EUR)",
+          "Implantée dans le hub international / frontalier de Basel (BS)",
+          "Conseil B2B & Holding : honoraires internationaux et gestion de trésorerie multi-devises"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "CH_DE",
+        "regionLabel": "Suisse Alémanique (DE)",
+        "subCode": "BS",
+        "subLabel": "Canton BS"
+      }
+    },
+    {
+      "id": "CH-CHE345148072",
+      "country": "CH",
+      "countryName": "Suisse",
+      "name": "LUPARO Holding GmbH",
+      "registrationNumber": "CHE-345.148.072",
+      "incorporationDate": "2026-12-04",
+      "legalForm": "Sàrl / GmbH",
+      "shareCapital": 20000,
+      "activity": "Die Gesellschaft bezweckt den Erwerb, das dauernde Halten, die Verwaltung und die Veräusserung von Beteiligungen an Unternehmen aller Art im In- und Ausland. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+      "address": "Grenzweg 903, 5728 Gontenschwil",
+      "city": "Gontenschwil",
+      "postalCode": "5728",
+      "canton": "AG",
+      "dirigeants": [
+        {
+          "name": "Philippe Henguely",
+          "firstName": "Philippe",
+          "lastName": "Henguely",
+          "role": "Associé-Gérant (Direction)",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "FOSC / SHAB (Registre du Commerce Suisse)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:01:20.825Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Holding & Participations",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=LUPARO%20Holding%20Suisse",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Philippe%20Henguely%20Suisse",
+      "northDataUrl": "https://www.northdata.fr/LUPARO%20Holding%20GmbH%2C%20Gontenschwil/CHE-345.148.072",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:01:20.998Z",
+      "compliance": {
+        "status": "conditional",
+        "badge": "🟡 Éligible (KYB Renforcé)",
+        "tag": "🟡 KYB Renforcé",
+        "industry": "Holding & Gestion de Participations (Propre Compte)",
+        "color": "amber",
+        "reason": "Holding patrimoniale ou opérationnelle (sans gestion de fonds clients tiers) : nécessite l'organigramme de détention et l'identité des bénéficiaires effectifs (UBO).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 67,
+        "badge": "💱 Fort Potentiel FX (CHF/EUR/USD)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "CHF",
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Société suisse (compte principal CHF) avec flux fournisseurs/clients naturels en Zone Euro (EUR)",
+          "Conseil B2B & Holding : honoraires internationaux et gestion de trésorerie multi-devises"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "CH_DE",
+        "regionLabel": "Suisse Alémanique (DE)",
+        "subCode": "AG",
+        "subLabel": "Canton AG"
+      }
+    },
+    {
+      "id": "CH-CHE249788761",
+      "country": "CH",
+      "countryName": "Suisse",
+      "name": "miet-chauffeur.ch GmbH",
+      "registrationNumber": "CHE-249.788.761",
+      "incorporationDate": "2026-12-04",
+      "legalForm": "Sàrl / GmbH",
+      "shareCapital": 20000,
+      "activity": "Die Gesellschaft bezweckt die Erbringung von Dienstleistungen im Bereich der Logistik, insbesondere im Zusammenhang mit Personen und Warentransporte sowie Handel von Waren und Dienstleistungen jeglicher Art. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen und Tochtergesellschaften errichten und sich an anderen Unternehmungen beteiligen. Die Gesellschaft ist berechtigt, im In- und Ausland Lizenzen, Patente und andere immaterielle Werte sowie Grundeigentum zu erwerben, zu belasten, zu veräussern und zu verwalten sowie Darlehen zu gewähren und Kredite aufzunehmen. Die Gesellschaft kann im Übrigen alle Geschäfte tätigen, die geeignet sind, den Zweck der Gesellschaft zu fördern, oder die direkt oder indirekt damit im Zusammenhang stehen.",
+      "address": "Hadwigstrasse 14, 9400 Rorschach",
+      "city": "Rorschach",
+      "postalCode": "9400",
+      "canton": "SG",
+      "dirigeants": [
+        {
+          "name": "Hans Gross",
+          "firstName": "Hans",
+          "lastName": "Gross",
+          "role": "Associé-Gérant (Direction)",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "FOSC / SHAB (Registre du Commerce Suisse)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:01:20.485Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Transport & Logistique",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=miet-chauffeur%20ch%20Suisse",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Hans%20Gross%20Suisse",
+      "northDataUrl": "https://www.northdata.fr/miet-chauffeur.ch%20GmbH%2C%20Rorschach/CHE-249.788.761",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:01:20.658Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Transport & Logistique",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 90,
+        "badge": "💱 Fort Potentiel FX (CHF/EUR/USD)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "CHF",
+          "EUR",
+          "USD",
+          "CNY",
+          "GBP"
+        ],
+        "reasons": [
+          "Société suisse (compte principal CHF) avec flux fournisseurs/clients naturels en Zone Euro (EUR)",
+          "Activité d'Import-Export / Négoce international : paiements fournisseurs récurrents en USD, EUR, GBP ou CNY"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "CH_DE",
+        "regionLabel": "Suisse Alémanique (DE)",
+        "subCode": "SG",
+        "subLabel": "Canton SG"
+      }
+    },
+    {
+      "id": "CH-CHE284852286",
+      "country": "CH",
+      "countryName": "Suisse",
+      "name": "Pizzeria Chez Manu Sàrl",
+      "registrationNumber": "CHE-284.852.286",
+      "incorporationDate": "2026-12-04",
+      "legalForm": "Sàrl / GmbH",
+      "shareCapital": 20000,
+      "activity": "la société a pour but l'exploitation et la gestion de tous types d'établissements publics, notamment restaurants, hôtels, bars, pizzérias ou cafés. La société exerce également le commerce, l'importation et l'exportation de produits manufacturés ou non. La société peut également accorder à ses filiales directes et indirectes, à ses associés ainsi qu'à des tiers, des prêts et d'autres financements directs ou indirects.",
+      "address": "Les Tâches 34, 1346 Les Bioux",
+      "city": "Les Bioux",
+      "postalCode": "1346",
+      "canton": "VD",
+      "dirigeants": [
+        {
+          "name": "Soares Lopes",
+          "firstName": "Soares",
+          "lastName": "Lopes",
+          "role": "Directeur Général / Gérant",
+          "isPrimary": true
+        },
+        {
+          "name": "Danistan Focking",
+          "firstName": "Danistan",
+          "lastName": "Focking",
+          "role": "Associé / Actionnaire",
+          "isPrimary": false
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "FOSC / SHAB (Registre du Commerce Suisse)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:01:19.117Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Restauration & Hôtellerie",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "Danistan Focking",
+        "role": "Associé / Actionnaire",
+        "isEstimated": false,
+        "linkedinSearchUrl": "https://www.linkedin.com/search/results/people/?keywords=Danistan%20Focking%20Pizzeria%20Chez%20Manu"
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=Pizzeria%20Chez%20Manu%20Suisse",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Soares%20Lopes%20Suisse",
+      "northDataUrl": "https://www.northdata.fr/Pizzeria%20Chez%20Manu%20S%C3%A0rl%2C%20Les%20Bioux/CHE-284.852.286",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:01:20.318Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Restauration & Hôtellerie",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 98,
+        "badge": "💱 Fort Potentiel FX (CHF/EUR/USD)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "CHF",
+          "EUR",
+          "USD",
+          "GBP"
+        ],
+        "reasons": [
+          "Société suisse (compte principal CHF) avec flux fournisseurs/clients naturels en Zone Euro (EUR)",
+          "Implantée dans le hub international / frontalier de Les Bioux (VD)",
+          "Hôtellerie, Tourisme & Conciergerie : clientèle internationale (encaissements USD, CHF, GBP)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "CH_FR",
+        "regionLabel": "Suisse Romande (FR)",
+        "subCode": "VD",
+        "subLabel": "Canton VD"
+      }
+    },
+    {
+      "id": "CH-CHE179285317",
+      "country": "CH",
+      "countryName": "Suisse",
+      "name": "Sidden Invest Sàrl",
+      "registrationNumber": "CHE-179.285.317",
+      "incorporationDate": "2026-12-04",
+      "legalForm": "Sàrl / GmbH",
+      "shareCapital": 20000,
+      "activity": "la société a pour but l'acquisition, la vente, l'administration et la gestion de participations à toutes entreprises commerciales, financières, immobilières et industrielles, la détention de brevets ainsi que toutes opérations financières sous quelque forme que ce soit, en Suisse ou à l'étranger. La société peut: exercer toutes activités financières, commerciales, industrielles, mobilières ou immobilières, en rapport direct ou indirect avec son but; créer des succursales ou des filiales en Suisse et à l'étranger; participer à toutes entreprises ayant un rapport direct ou indirect avec son but en Suisse ou à l'étranger; accorder des prêts ou des garanties aux associés ou à des tiers, si cela favorise ses intérêts.",
+      "address": "c/o Denis Boillet, Chemin de la Riaz 2, 1377 Oulens-sous-Echallens",
+      "city": "Oulens-sous-Echallens",
+      "postalCode": "1377",
+      "canton": "VD",
+      "dirigeants": [
+        {
+          "name": "Denis Boillet",
+          "firstName": "Denis",
+          "lastName": "Boillet",
+          "role": "Associé-Gérant (Direction)",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "FOSC / SHAB (Registre du Commerce Suisse)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:01:18.793Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Holding & Participations",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=Sidden%20Invest%20Suisse",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Denis%20Boillet%20Suisse",
+      "northDataUrl": "https://www.northdata.fr/Sidden%20Invest%20S%C3%A0rl%2C%20Oulens-sous-Echallens/CHE-179.285.317",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:01:18.950Z",
+      "compliance": {
+        "status": "conditional",
+        "badge": "🟡 Éligible (KYB Renforcé)",
+        "tag": "🟡 KYB Renforcé",
+        "industry": "Holding & Gestion de Participations (Propre Compte)",
+        "color": "amber",
+        "reason": "Holding patrimoniale ou opérationnelle (sans gestion de fonds clients tiers) : nécessite l'organigramme de détention et l'identité des bénéficiaires effectifs (UBO).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 82,
+        "badge": "💱 Fort Potentiel FX (CHF/EUR/USD)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "CHF",
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Société suisse (compte principal CHF) avec flux fournisseurs/clients naturels en Zone Euro (EUR)",
+          "Implantée dans le hub international / frontalier de Oulens-sous-Echallens (VD)",
+          "Conseil B2B & Holding : honoraires internationaux et gestion de trésorerie multi-devises"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "CH_FR",
+        "regionLabel": "Suisse Romande (FR)",
+        "subCode": "VD",
+        "subLabel": "Canton VD"
+      }
+    },
+    {
+      "id": "CH-CHE340317657",
+      "country": "CH",
+      "countryName": "Suisse",
+      "name": "JL Innovation Group Sagl",
+      "registrationNumber": "CHE-340.317.657",
+      "incorporationDate": "2026-12-04",
+      "legalForm": "Sàrl / GmbH",
+      "shareCapital": 20000,
+      "activity": "La società ha per scopo la prestazione di servizi di consulenza informatica e tecnologica, l'analisi, la progettazione, lo sviluppo, la realizzazione, l'implementazione, la manutenzione, la gestione e la commercializzazione di software, applicazioni, piattaforme digitali e soluzioni informatiche, nonché la fornitura di servizi connessi alle tecnologie dell'informazione. La società può inoltre svolgere attività di consulenza aziendale e gestionale, assumere mandati di amministrazione, gestione e supporto operativo di società, nonché costituire, acquisire, detenere, amministrare e cedere partecipazioni in società e imprese, in Svizzera e all'estero. Può altresì acquisire, gestire, valorizzare e cedere diritti di proprietà intellettuale, marchi, brevetti, licenze e know-how, costituire succursali e filiali in Svizzera e all'estero e compiere tutte le operazioni commerciali, finanziarie e mobiliari direttamente o indirettamente connesse con il raggiungimento dello scopo sociale.",
+      "address": "Via Penate 4, 6850 Mendrisio",
+      "city": "Mendrisio",
+      "postalCode": "6850",
+      "canton": "TI",
+      "dirigeants": [
+        {
+          "name": "Jonathan Loise",
+          "firstName": "Jonathan",
+          "lastName": "Loise",
+          "role": "Associé / Actionnaire",
+          "isPrimary": true
+        },
+        {
+          "name": "Viviana Monga",
+          "firstName": "Viviana",
+          "lastName": "Monga",
+          "role": "Directeur Général / Gérant",
+          "isPrimary": false
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [
+        {
+          "countryCode": "IT",
+          "countryName": "Italie",
+          "flag": "🇮🇹",
+          "entityName": "Établissement / Actionnaire (Barlassina)",
+          "relation": "Lien transfrontalier enregistré au registre",
+          "city": "Barlassina"
+        }
+      ],
+      "source": "FOSC / SHAB (Registre du Commerce Suisse)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:01:18.452Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Tech & Logiciel",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "Viviana Monga",
+        "role": "Directeur Général / Gérant",
+        "isEstimated": false,
+        "linkedinSearchUrl": "https://www.linkedin.com/search/results/people/?keywords=Viviana%20Monga%20JL%20Innovation%20Group"
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=JL%20Innovation%20Group%20Suisse",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Jonathan%20Loise%20Suisse",
+      "northDataUrl": "https://www.northdata.fr/JL%20Innovation%20Group%20Sagl%2C%20Mendrisio/CHE-340.317.657",
+      "isCrossBorder": true,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:01:18.626Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Tech & Logiciel",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 98,
+        "badge": "💱 Fort Potentiel FX (CHF/EUR/USD)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "CHF",
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Société suisse (compte principal CHF) avec flux fournisseurs/clients naturels en Zone Euro (EUR)",
+          "Implantée dans le hub international / frontalier de Mendrisio (TI)",
+          "Secteur Tech / SaaS : facturation d'infrastructures Cloud & outils logiciels en USD + scalabilité internationale"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "CH_IT",
+        "regionLabel": "Suisse Italienne (IT)",
+        "subCode": "TI",
+        "subLabel": "Canton TI"
+      }
+    },
+    {
+      "id": "CH-CHE212342135",
+      "country": "CH",
+      "countryName": "Suisse",
+      "name": "Uby oak SA",
+      "registrationNumber": "CHE-212.342.135",
+      "incorporationDate": "2026-12-04",
+      "legalForm": "SA / AG",
+      "shareCapital": 100000,
+      "activity": "La société a pour but : la prise et l'aliénation de participations à toutes sociétés industrielles, commerciales, financières, immobilières ou autres en Suisse et à l'étranger, ainsi que la gestion de telles participations et le financement de sociétés filiales ; à l'exclusion de toutes opérations prohibées par la Loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des personnes à l'étranger (LFAIE). Gestion de sociétés et exercice de mandats d'administration et de gestion. La société peut accorder des prêts ou des garanties à des actionnaires ou à des tiers, dans l'intérêt de la société. Toutes prestations de services et toutes opérations convergentes à ces buts.",
+      "address": "Rue des Noyers 11, 2000 Neuchâtel",
+      "city": "Neuchâtel",
+      "postalCode": "2000",
+      "canton": "NE",
+      "dirigeants": [
+        {
+          "name": "Basil Reymond",
+          "firstName": "Basil",
+          "lastName": "Reymond",
+          "role": "Membre du Conseil d'Administration (Board)",
+          "isPrimary": true
+        },
+        {
+          "name": "Jérôme Buehlmann",
+          "firstName": "Jérôme",
+          "lastName": "Buehlmann",
+          "role": "Membre du Conseil d'Administration (Board)",
+          "isPrimary": false
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "FOSC / SHAB (Registre du Commerce Suisse)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:01:17.630Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Holding & Participations",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "Jérôme Buehlmann",
+        "role": "Membre du Conseil d'Administration (Board)",
+        "isEstimated": false,
+        "linkedinSearchUrl": "https://www.linkedin.com/search/results/people/?keywords=J%C3%A9r%C3%B4me%20Buehlmann%20Uby%20oak"
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=Uby%20oak%20Suisse",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Basil%20Reymond%20Suisse",
+      "northDataUrl": "https://www.northdata.fr/Uby%20oak%20SA%2C%20Neuch%C3%A2tel/CHE-212.342.135",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:01:17.777Z",
+      "compliance": {
+        "status": "conditional",
+        "badge": "🟡 Éligible (KYB Renforcé)",
+        "tag": "🟡 KYB Renforcé",
+        "industry": "Holding & Gestion de Participations (Propre Compte)",
+        "color": "amber",
+        "reason": "Holding patrimoniale ou opérationnelle (sans gestion de fonds clients tiers) : nécessite l'organigramme de détention et l'identité des bénéficiaires effectifs (UBO).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 87,
+        "badge": "💱 Fort Potentiel FX (CHF/EUR/USD)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "CHF",
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Société suisse (compte principal CHF) avec flux fournisseurs/clients naturels en Zone Euro (EUR)",
+          "Conseil B2B & Holding : honoraires internationaux et gestion de trésorerie multi-devises",
+          "Capital social élevé (100 000 CHF) indiquant un fort volume de trésorerie"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "CH_FR",
+        "regionLabel": "Suisse Romande (FR)",
+        "subCode": "NE",
+        "subLabel": "Canton NE"
+      }
+    },
+    {
+      "id": "CH-CHE152980784",
+      "country": "CH",
+      "countryName": "Suisse",
+      "name": "Valentin Kronig Architektur GmbH",
+      "registrationNumber": "CHE-152.980.784",
+      "incorporationDate": "2026-12-04",
+      "legalForm": "Sàrl / GmbH",
+      "shareCapital": 20000,
+      "activity": "Die Gesellschaft bezweckt den Betrieb eines Büros für Architektur, Innenarchitektur, Planung und Bauleitung und alle damit zusammenhängenden Dienstleistungen. Sie kann Zweigniederlassungen errichten, sich an anderen Unternehmungen beteiligen, Rechte, Patente, Lizenzen und gleichartige oder verwandte Unternehmen erwerben oder sich mit solchen zusammenschliessen. Sie kann Grundeigentum erwerben, belasten, verwalten und veräussern. Sie kann Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien oder Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+      "address": "Schluhmattstrasse 143, 3920 Zermatt",
+      "city": "Zermatt",
+      "postalCode": "3920",
+      "canton": "VS",
+      "dirigeants": [
+        {
+          "name": "Valentin Kronig",
+          "firstName": "Valentin",
+          "lastName": "Kronig",
+          "role": "Associé-Gérant (Direction)",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "FOSC / SHAB (Registre du Commerce Suisse)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:01:17.290Z",
+      "incorporationYear": "2026",
+      "activityCategory": "BTP & Construction",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=Valentin%20Kronig%20Architektur%20Suisse",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Valentin%20Kronig%20Suisse",
+      "northDataUrl": "https://www.northdata.fr/Valentin%20Kronig%20Architektur%20GmbH%2C%20Zermatt/CHE-152.980.784",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:01:17.463Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "BTP & Construction",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 60,
+        "badge": "💱 Fort Potentiel FX (CHF/EUR/USD)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "CHF",
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Société suisse (compte principal CHF) avec flux fournisseurs/clients naturels en Zone Euro (EUR)",
+          "Implantée dans le hub international / frontalier de Zermatt (VS)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "CH_FR",
+        "regionLabel": "Suisse Romande (FR)",
+        "subCode": "VS",
+        "subLabel": "Canton VS"
+      }
+    },
+    {
+      "id": "CH-CHE354600450",
+      "country": "CH",
+      "countryName": "Suisse",
+      "name": "Idun Nordic Shipping SA",
+      "registrationNumber": "CHE-354.600.450",
+      "incorporationDate": "2026-12-04",
+      "legalForm": "SA / AG",
+      "shareCapital": 100000,
+      "activity": "la société a pour but, en Suisse et à l'étranger, l'acquisition, la vente, la détention de participations, notamment en relation avec des navires, dans tous types de sociétés et entreprises, à l'exclusion de participation immobilière. A cet effet, la société peut fournir des services administratifs et participer à des entreprises industrielles et commerciales. Elle peut également participer au financement, notamment par la fourniture de garanties et sûretés de toute sorte, à d'autres entités du groupe auquel la société appartient dans l'intérêt dudit groupe, et établir des succursales en Suisse et à l'étranger. La société peut également exercer toutes activités se rattachant directement ou indirectement au but énoncé ci-dessus.",
+      "address": "c/o Christian et Roukia Skröder, Route de Lausanne 3, 1096 Cully",
+      "city": "Cully",
+      "postalCode": "1096",
+      "canton": "VD",
+      "dirigeants": [
+        {
+          "name": "Christian Skröder",
+          "firstName": "Christian",
+          "lastName": "Skröder",
+          "role": "Membre du Conseil d'Administration (Board)",
+          "isPrimary": true
+        },
+        {
+          "name": "Roukia Skröder",
+          "firstName": "Roukia",
+          "lastName": "Skröder",
+          "role": "Membre du Conseil d'Administration (Board)",
+          "isPrimary": false
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "FOSC / SHAB (Registre du Commerce Suisse)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:01:16.976Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Holding & Participations",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "Roukia Skröder",
+        "role": "Membre du Conseil d'Administration (Board)",
+        "isEstimated": false,
+        "linkedinSearchUrl": "https://www.linkedin.com/search/results/people/?keywords=Roukia%20Skr%C3%B6der%20Idun%20Nordic%20Shipping"
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=Idun%20Nordic%20Shipping%20Suisse",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Christian%20Skr%C3%B6der%20Suisse",
+      "northDataUrl": "https://www.northdata.fr/Idun%20Nordic%20Shipping%20SA%2C%20Cully/CHE-354.600.450",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:01:17.123Z",
+      "compliance": {
+        "status": "conditional",
+        "badge": "🟡 Éligible (KYB Renforcé)",
+        "tag": "🟡 KYB Renforcé",
+        "industry": "Holding & Gestion de Participations (Propre Compte)",
+        "color": "amber",
+        "reason": "Holding patrimoniale ou opérationnelle (sans gestion de fonds clients tiers) : nécessite l'organigramme de détention et l'identité des bénéficiaires effectifs (UBO).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 98,
+        "badge": "💱 Fort Potentiel FX (CHF/EUR/USD)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "CHF",
+          "EUR",
+          "USD",
+          "CNY",
+          "GBP"
+        ],
+        "reasons": [
+          "Société suisse (compte principal CHF) avec flux fournisseurs/clients naturels en Zone Euro (EUR)",
+          "Implantée dans le hub international / frontalier de Cully (VD)",
+          "Activité d'Import-Export / Négoce international : paiements fournisseurs récurrents en USD, EUR, GBP ou CNY"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "CH_FR",
+        "regionLabel": "Suisse Romande (FR)",
+        "subCode": "VD",
+        "subLabel": "Canton VD"
+      }
+    },
+    {
+      "id": "CH-CHE188278517",
+      "country": "CH",
+      "countryName": "Suisse",
+      "name": "THAG Groupe Sàrl",
+      "registrationNumber": "CHE-188.278.517",
+      "incorporationDate": "2026-12-04",
+      "legalForm": "Sàrl / GmbH",
+      "shareCapital": 40000,
+      "activity": "La société a pour but d'acquérir, détenir, gérer et aliéner des participations directes et indirectes dans tous types de sociétés, notamment commerciales, industrielles, financières et immobilières, ainsi que le financement de sociétés affiliées.",
+      "address": "c/o Antonio Colaci et Héléne Jeannine Renée Macé, Chemin du Mihi 80, 1997 Sornard (Nendaz)",
+      "city": "Sornard (Nendaz)",
+      "postalCode": "1997",
+      "canton": "VS",
+      "dirigeants": [
+        {
+          "name": "Antonio Colaci",
+          "firstName": "Antonio",
+          "lastName": "Colaci",
+          "role": "Directeur Général / Gérant",
+          "isPrimary": true
+        },
+        {
+          "name": "Hélène Macé",
+          "firstName": "Hélène",
+          "lastName": "Macé",
+          "role": "Directeur Général / Gérant",
+          "isPrimary": false
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "FOSC / SHAB (Registre du Commerce Suisse)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:01:16.652Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Holding & Participations",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "Hélène Macé",
+        "role": "Directeur Général / Gérant",
+        "isEstimated": false,
+        "linkedinSearchUrl": "https://www.linkedin.com/search/results/people/?keywords=H%C3%A9l%C3%A8ne%20Mac%C3%A9%20THAG%20Groupe"
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=THAG%20Groupe%20Suisse",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Antonio%20Colaci%20Suisse",
+      "northDataUrl": "https://www.northdata.fr/THAG%20Groupe%20S%C3%A0rl%2C%20Sornard%20(Nendaz)/CHE-188.278.517",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:01:16.809Z",
+      "compliance": {
+        "status": "conditional",
+        "badge": "🟡 Éligible (KYB Renforcé)",
+        "tag": "🟡 KYB Renforcé",
+        "industry": "Holding & Gestion de Participations (Propre Compte)",
+        "color": "amber",
+        "reason": "Holding patrimoniale ou opérationnelle (sans gestion de fonds clients tiers) : nécessite l'organigramme de détention et l'identité des bénéficiaires effectifs (UBO).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 92,
+        "badge": "💱 Fort Potentiel FX (CHF/EUR/USD)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "CHF",
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Société suisse (compte principal CHF) avec flux fournisseurs/clients naturels en Zone Euro (EUR)",
+          "Implantée dans le hub international / frontalier de Sornard (Nendaz) (VS)",
+          "Conseil B2B & Holding : honoraires internationaux et gestion de trésorerie multi-devises"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "CH_FR",
+        "regionLabel": "Suisse Romande (FR)",
+        "subCode": "VS",
+        "subLabel": "Canton VS"
+      }
+    },
+    {
+      "id": "CH-CHE390715592",
+      "country": "CH",
+      "countryName": "Suisse",
+      "name": "Lunecia Sàrl",
+      "registrationNumber": "CHE-390.715.592",
+      "incorporationDate": "2026-12-04",
+      "legalForm": "Sàrl / GmbH",
+      "shareCapital": 20000,
+      "activity": "La société a pour but l'acquisition, la détention, la gestion, l'administration et l'aliénation de participations dans des entreprises et sociétés de tous secteurs d'activité en Suisse, ainsi que la réalisation d'investissements pour son propre compte, le tout à l'exception des opérations prohibées par la LFAIE. Elle peut également acquérir, détenir, gérer, exploiter, mettre en valeur et aliéner des biens immobiliers en Suisse, directement ou indirectement, à l'exception des opérations prohibées par la LFAIE. La société peut exercer toute activité et dispenser des conseils notamment dans les domaines de la gestion et de l'administration de sociétés. Elle peut effectuer toutes opérations financières et de placement pour son propre compte, accorder des prêts, des avances et des garanties à des sociétés liées ou à des tiers, ainsi que conclure toutes opérations en rapport direct ou indirect avec son but. Elle peut créer des succursales et des filiales en Suisse.",
+      "address": "c/o Lionel Elie Delacoste, Chemin de l'Hôpital 15, 1870 Monthey",
+      "city": "Monthey",
+      "postalCode": "1870",
+      "canton": "VS",
+      "dirigeants": [
+        {
+          "name": "Lionel Delacoste",
+          "firstName": "Lionel",
+          "lastName": "Delacoste",
+          "role": "Directeur Général / Gérant",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "FOSC / SHAB (Registre du Commerce Suisse)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:01:15.876Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Holding & Participations",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=Lunecia%20Suisse",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Lionel%20Delacoste%20Suisse",
+      "northDataUrl": "https://www.northdata.fr/Lunecia%20S%C3%A0rl%2C%20Monthey/CHE-390.715.592",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:01:16.318Z",
+      "compliance": {
+        "status": "conditional",
+        "badge": "🟡 Éligible (KYB Renforcé)",
+        "tag": "🟡 KYB Renforcé",
+        "industry": "Holding & Gestion de Participations (Propre Compte)",
+        "color": "amber",
+        "reason": "Holding patrimoniale ou opérationnelle (sans gestion de fonds clients tiers) : nécessite l'organigramme de détention et l'identité des bénéficiaires effectifs (UBO).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 82,
+        "badge": "💱 Fort Potentiel FX (CHF/EUR/USD)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "CHF",
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Société suisse (compte principal CHF) avec flux fournisseurs/clients naturels en Zone Euro (EUR)",
+          "Implantée dans le hub international / frontalier de Monthey (VS)",
+          "Conseil B2B & Holding : honoraires internationaux et gestion de trésorerie multi-devises"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "CH_FR",
+        "regionLabel": "Suisse Romande (FR)",
+        "subCode": "VS",
+        "subLabel": "Canton VS"
+      }
+    },
+    {
+      "id": "CH-CHE341194647",
+      "country": "CH",
+      "countryName": "Suisse",
+      "name": "Delunina Holding SA",
+      "registrationNumber": "CHE-341.194.647",
+      "incorporationDate": "2026-12-04",
+      "legalForm": "SA / AG",
+      "shareCapital": 100000,
+      "activity": "La société a pour but la prise de participations dans toutes entreprises commerciales, industrielles, financières, de services et immobilières, en Suisse et à l'étranger, ainsi que la gestion, l'administration, le financement et l'aliénation de telles participations, à l'exclusion des opérations prohibées par la LFAIE. La société pourra accorder des prêts, cautionnements et garanties aux sociétés du groupe et à des tiers, acquérir, détenir, gérer et aliéner des brevets, licences, marques et autres droits de propriété intellectuelle, et fournir toutes prestations de conseil, d'administration et de services aux sociétés dans lesquelles elle détient une participation. La société pourra acquérir, grever et aliéner des immeubles, à l'exclusion des opérations prohibées par la LFAIE, créer des succursales en Suisse et à l'étranger, participer à toute société et effectuer toutes opérations se rattachant directement ou indirectement à son but principal.",
+      "address": "c/o UNIVERRE PRO UVA AG, Rue de l'Ile Falcon 21, 3960 Sierre",
+      "city": "Sierre",
+      "postalCode": "3960",
+      "canton": "VS",
+      "dirigeants": [
+        {
+          "name": "Désirée Georges",
+          "firstName": "Désirée",
+          "lastName": "Georges",
+          "role": "Mandataire / Membre du Board",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [
+        {
+          "name": "UNIVERRE PRO UVA AG",
+          "roleHeld": "Siège / Fiduciaire / Groupe (c/o)",
+          "legalForm": "SA / AG",
+          "city": "Sierre"
+        }
+      ],
+      "internationalLinks": [],
+      "source": "FOSC / SHAB (Registre du Commerce Suisse)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:01:15.535Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Holding & Participations",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=Delunina%20Holding%20Suisse",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=D%C3%A9sir%C3%A9e%20Georges%20Suisse",
+      "northDataUrl": "https://www.northdata.fr/Delunina%20Holding%20SA%2C%20Sierre/CHE-341.194.647",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:01:15.709Z",
+      "compliance": {
+        "status": "conditional",
+        "badge": "🟡 Éligible (KYB Renforcé)",
+        "tag": "🟡 KYB Renforcé",
+        "industry": "Holding & Gestion de Participations (Propre Compte)",
+        "color": "amber",
+        "reason": "Holding patrimoniale ou opérationnelle (sans gestion de fonds clients tiers) : nécessite l'organigramme de détention et l'identité des bénéficiaires effectifs (UBO).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 98,
+        "badge": "💱 Fort Potentiel FX (CHF/EUR/USD)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "CHF",
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Société suisse (compte principal CHF) avec flux fournisseurs/clients naturels en Zone Euro (EUR)",
+          "Implantée dans le hub international / frontalier de Sierre (VS)",
+          "Conseil B2B & Holding : honoraires internationaux et gestion de trésorerie multi-devises"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "CH_FR",
+        "regionLabel": "Suisse Romande (FR)",
+        "subCode": "VS",
+        "subLabel": "Canton VS"
+      }
+    },
+    {
+      "id": "CH-CHE255907790",
+      "country": "CH",
+      "countryName": "Suisse",
+      "name": "R&B Heights Sàrl",
+      "registrationNumber": "CHE-255.907.790",
+      "incorporationDate": "2026-12-04",
+      "legalForm": "Sàrl / GmbH",
+      "shareCapital": 20000,
+      "activity": "La société a pour but toute activité conforme à la LFAIE dans le domaine de l'immobilier, notamment le développement, la construction, la rénovation, l'achat, la vente, la gestion, la location et le courtage immobilier. Elle a aussi pour objet l'exploitation de logements avec toutes prestations de service, notamment dans le domaine de l'hospitalité et du sport. D'une manière générale, la société pourra en outre effectuer toutes les opérations qui se rapportent directement ou indirectement à son but social et qui en favorisent le développement, y compris la prise de participations dans d'autres sociétés. Elle peut créer des succursales en Suisse et à l'étranger ou fonder des sociétés visant un but identique ou analogue, faire toutes opérations mobilières, immobilières (dont l'affectation est conforme à la LFAIE, par exemple l'acquisition d'établissement stables) et financières et conclure tout contrat en rapport direct ou indirect avec le but social ou de nature à contribuer au développement de celui-ci. Elle peut également accorder des prêts ou des garanties à des associés ou des tiers, si cela favorise ses intérêts.",
+      "address": "Chemin des Bornes 105, 1997 Haute-Nendaz",
+      "city": "Haute-Nendaz",
+      "postalCode": "1997",
+      "canton": "VS",
+      "dirigeants": [
+        {
+          "name": "Magali Rigoli",
+          "firstName": "Magali",
+          "lastName": "Rigoli",
+          "role": "Directeur Général / Gérant",
+          "isPrimary": true
+        },
+        {
+          "name": "Benjamin Lebreton",
+          "firstName": "Benjamin",
+          "lastName": "Lebreton",
+          "role": "Associé / Actionnaire",
+          "isPrimary": false
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "FOSC / SHAB (Registre du Commerce Suisse)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:01:14.376Z",
+      "incorporationYear": "2026",
+      "activityCategory": "BTP & Construction",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "Benjamin Lebreton",
+        "role": "Associé / Actionnaire",
+        "isEstimated": false,
+        "linkedinSearchUrl": "https://www.linkedin.com/search/results/people/?keywords=Benjamin%20Lebreton%20R%20B%20Heights"
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=R%20B%20Heights%20Suisse",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Magali%20Rigoli%20Suisse",
+      "northDataUrl": "https://www.northdata.fr/R%26B%20Heights%20S%C3%A0rl%2C%20Haute-Nendaz/CHE-255.907.790",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:01:14.533Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "BTP & Construction",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 92,
+        "badge": "💱 Fort Potentiel FX (CHF/EUR/USD)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "CHF",
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Société suisse (compte principal CHF) avec flux fournisseurs/clients naturels en Zone Euro (EUR)",
+          "Implantée dans le hub international / frontalier de Haute-Nendaz (VS)",
+          "Conseil B2B & Holding : honoraires internationaux et gestion de trésorerie multi-devises"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "CH_FR",
+        "regionLabel": "Suisse Romande (FR)",
+        "subCode": "VS",
+        "subLabel": "Canton VS"
+      }
+    },
+    {
+      "id": "CH-CHE221823379",
+      "country": "CH",
+      "countryName": "Suisse",
+      "name": "Perfect Hammer Sàrl",
+      "registrationNumber": "CHE-221.823.379",
+      "incorporationDate": "2026-12-04",
+      "legalForm": "Sàrl / GmbH",
+      "shareCapital": 20000,
+      "activity": "la fourniture de tous services dans le domaine automobile, notamment la réparation, la remise en état, le débosselage sans peinture, la carrosserie, la peinture, le remplacement d'éléments, le démontage et le remontage. Elle a également pour but l'achat, la vente, l'importation, l'exportation, la distribution, la représentation, le courtage et la location de véhicules automobiles, de pièces détachées, d'accessoires, d'outillages, d'équipements, de machines, de logiciels et de tous types de produits, le conseil, l'intermédiation, la gestion de projets, de sinistres et de flottes, la sous-traitance et la coordination d'opérations. Elle peut créer, acquérir, exploiter et céder des marques, licences, logiciels, plateformes numériques et droits de propriété intellectuelle. La société peut en outre exercer toute autre activité ayant un lien direct ou indirect avec ces buts; elle peut notamment créer des succursales en Suisse et à l'étranger, participer à d'autres entreprises en Suisse et à l'étranger, acquérir des entreprises visant un but identique ou analogue, ou fusionner avec de telles entreprises, faire toutes opérations et conclure tous contrats propres à développer et à étendre son but ou s'y rapportant directement ou indirectement.",
+      "address": "c/o Jenny Beauty Sàrl, Avenue PICTET-De-ROCHEMONT 19, 1207 Genève",
+      "city": "Genève",
+      "postalCode": "1207",
+      "canton": "GE",
+      "dirigeants": [
+        {
+          "name": "Junior Silva",
+          "firstName": "Junior",
+          "lastName": "Silva",
+          "role": "Associé / Actionnaire",
+          "isPrimary": true
+        },
+        {
+          "name": "Dias Costa",
+          "firstName": "Dias",
+          "lastName": "Costa",
+          "role": "Directeur Général / Gérant",
+          "isPrimary": false
+        }
+      ],
+      "corporateLinks": [
+        {
+          "name": "Jenny Beauty Sàrl",
+          "roleHeld": "Siège / Fiduciaire / Groupe (c/o)",
+          "legalForm": "Sàrl / GmbH",
+          "city": "Genève"
+        }
+      ],
+      "internationalLinks": [
+        {
+          "countryCode": "PT",
+          "countryName": "Portugal",
+          "flag": "🇵🇹",
+          "entityName": "Actionnariat / Direction Luso-Suisse (PT ↔ CH)",
+          "relation": "Associé / Dirigeant International",
+          "city": "Portugal"
+        }
+      ],
+      "source": "FOSC / SHAB (Registre du Commerce Suisse)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:01:12.530Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Consulting & Conseil",
+      "website": "https://perfecthammer.ch",
+      "websiteStatus": "Certifié SSL & Contenu Vérifié",
+      "domain": "perfecthammer.ch",
+      "emails": [
+        {
+          "email": "junior.silva@perfecthammer.ch",
+          "type": "Nominatif Dirigeant (MX vérifié)",
+          "confidence": 90,
+          "recommended": true
+        },
+        {
+          "email": "contact@perfecthammer.ch",
+          "type": "Standard Direction (MX vérifié)",
+          "confidence": 80,
+          "recommended": false
+        }
+      ],
+      "bestEmail": "junior.silva@perfecthammer.ch",
+      "emailSource": "Serveur Mail MX Actif (perfecthammer.ch)",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "Dias Costa",
+        "role": "Directeur Général / Gérant",
+        "isEstimated": false,
+        "linkedinSearchUrl": "https://www.linkedin.com/search/results/people/?keywords=Dias%20Costa%20Perfect%20Hammer"
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=Perfect%20Hammer%20Suisse",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Junior%20Silva%20Suisse",
+      "northDataUrl": "https://www.northdata.fr/Perfect%20Hammer%20S%C3%A0rl%2C%20Gen%C3%A8ve/CHE-221.823.379",
+      "isCrossBorder": true,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 100,
+        "level": "high",
+        "label": "Élevée (Prêt à prospecter)",
+        "color": "emerald",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Site web officiel actif & anti-homonyme vérifié",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Serveur de messagerie MX opérationnel",
+            "pts": 15,
+            "ok": true
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 100,
+      "enrichedAt": "2026-12-04T05:01:14.040Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Consulting & Conseil",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 98,
+        "badge": "💱 Fort Potentiel FX (CHF/EUR/USD)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "CHF",
+          "EUR",
+          "USD",
+          "GBP"
+        ],
+        "reasons": [
+          "Société suisse (compte principal CHF) avec flux fournisseurs/clients naturels en Zone Euro (EUR)",
+          "Implantée dans le hub international / frontalier de Genève (GE)",
+          "E-Commerce & Distribution : encaissements clients multi-devises et achats fournisseurs hors zone Euro"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "CH_FR",
+        "regionLabel": "Suisse Romande (FR)",
+        "subCode": "GE",
+        "subLabel": "Canton GE"
+      }
+    },
+    {
+      "id": "FR-133268003",
+      "country": "FR",
+      "countryName": "France",
+      "name": "REGULUS",
+      "registrationNumber": "133268003",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 5000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "L'acquisition, la détention, la gestion et la cession de titres de société non cotée.",
+      "address": "231 rue Saint-Honoré",
+      "city": "Paris",
+      "postalCode": "75001",
+      "dirigeants": [
+        {
+          "name": "Anthony BOURBON",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:01:02.004Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Consulting & Conseil",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=REGULUS%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Anthony%20BOURBON%20France",
+      "northDataUrl": "https://www.northdata.fr/REGULUS%2C%20Paris/Siren%20133268003",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:01:04.877Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Consulting & Conseil",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 37,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_IDF",
+        "regionLabel": "Île-de-France (Paris & RP)",
+        "subCode": "75",
+        "subLabel": "Dépt 75"
+      }
+    },
+    {
+      "id": "FR-133291419",
+      "country": "FR",
+      "countryName": "France",
+      "name": "NEXORA",
+      "registrationNumber": "133291419",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 1000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "Le nettoyage courant, non spécialisé, de tous types de bâtiments.",
+      "address": "60 rue François 1er",
+      "city": "Paris",
+      "postalCode": "75008",
+      "dirigeants": [
+        {
+          "name": "Hamed KHAN",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:00:58.985Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Services B2B",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=NEXORA%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Hamed%20KHAN%20France",
+      "northDataUrl": "https://www.northdata.fr/NEXORA%2C%20Paris/Siren%20133291419",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:01:01.229Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Services B2B",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 15,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_IDF",
+        "regionLabel": "Île-de-France (Paris & RP)",
+        "subCode": "75",
+        "subLabel": "Dépt 75"
+      }
+    },
+    {
+      "id": "FR-133210682",
+      "country": "FR",
+      "countryName": "France",
+      "name": "MEDORA",
+      "registrationNumber": "133210682",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 5000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "La recherche, le développement, la conception, la fabrication, la production, l'achat, la vente, la distribution, l'importation, l'exportation, le négoce, la promotion, le marketing et la commercialisation de dispositifs médicaux, produits, équipements, instruments, accessoires, logiciels, et autres technologies destinées au diagnostic, au traitement, à la prévention, et au suivi des maladies, ainsi que pour le bien-être physique et mental des personnes, la prestation de services de conseil, d'assistance technique, de formation, et de support en lien avec les dispositifs médicaux, produits et technologies susmentionnés.",
+      "address": "22 rue Vieille-du-Temple",
+      "city": "Paris",
+      "postalCode": "75004",
+      "dirigeants": [
+        {
+          "name": "Armand FATALOT",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:00:49.902Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Import / Export",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=MEDORA%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Armand%20FATALOT%20France",
+      "northDataUrl": "https://www.northdata.fr/MEDORA%2C%20Paris/Siren%20133210682",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:00:58.985Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Import / Export",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 60,
+        "badge": "💱 Fort Potentiel FX (EUR/USD/CNY)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "EUR",
+          "USD",
+          "CNY",
+          "GBP"
+        ],
+        "reasons": [
+          "Pôle économique à forte ouverture internationale (Dépt 75)",
+          "Activité d'Import-Export / Négoce international : paiements fournisseurs récurrents en USD, EUR, GBP ou CNY"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_IDF",
+        "regionLabel": "Île-de-France (Paris & RP)",
+        "subCode": "75",
+        "subLabel": "Dépt 75"
+      }
+    },
+    {
+      "id": "FR-133297309",
+      "country": "FR",
+      "countryName": "France",
+      "name": "FIN DE JOURNEE PRODUCTIONS",
+      "registrationNumber": "133297309",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 5000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "Production de films institutionnels et publicitaires, production de documentaires et de longs métrage pour le cinéma",
+      "address": "45 rue Vivienne",
+      "city": "Paris",
+      "postalCode": "75002",
+      "dirigeants": [
+        {
+          "name": "Jean-Claude AMILHAT",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:00:49.666Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Services B2B",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=FIN%20DE%20JOURNEE%20PRODUCTIONS%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Jean-Claude%20AMILHAT%20France",
+      "northDataUrl": "https://www.northdata.fr/FIN%20DE%20JOURNEE%20PRODUCTIONS%2C%20Paris/Siren%20133297309",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:00:49.729Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Services B2B",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 15,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_IDF",
+        "regionLabel": "Île-de-France (Paris & RP)",
+        "subCode": "75",
+        "subLabel": "Dépt 75"
+      }
+    },
+    {
+      "id": "FR-132414129",
+      "country": "FR",
+      "countryName": "France",
+      "name": "PiéRA",
+      "registrationNumber": "132414129",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SARL / EURL",
+      "shareCapital": 1000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "acquisition, administration, gestion par location meublée ou autrement de tous immeubles et biens immobiliers",
+      "address": "10 Rue de la Croix",
+      "city": "Illkirch-Graffenstaden",
+      "postalCode": "67400",
+      "dirigeants": [
+        {
+          "name": "Fabien WALLISER",
+          "role": "Gérant",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:00:48.133Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Consulting & Conseil",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=Pi%C3%A9RA%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Fabien%20WALLISER%20France",
+      "northDataUrl": "https://www.northdata.fr/Pi%C3%A9RA%2C%20Illkirch-Graffenstaden/Siren%20132414129",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:00:49.133Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Consulting & Conseil",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 37,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_HDF_GE",
+        "regionLabel": "Nord & Grand Est",
+        "subCode": "67",
+        "subLabel": "Dépt 67"
+      }
+    },
+    {
+      "id": "FR-132988767",
+      "country": "FR",
+      "countryName": "France",
+      "name": "LES COURS MALINS",
+      "registrationNumber": "132988767",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 1000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "La Société a pour objet, en France et à l'étranger : la prise, la détention, la gestion, l'administration et la cession de toutes participations dans toutes sociétés, entreprises ou groupements ; la création, l'acquisition, le financement, le développement et la cession de toutes sociétés ou activités ; l'animation, la coordination et la définition de la stratégie des sociétés qu'elle contrôle directement ou indirectement ; la fourniture à ses filiales et participations de toutes prestations de conseil, d'assistance et de services, notamment en matière de direction, stratégie, développement commercial, gestion administrative, financière, comptable, juridique, informatique, marketing, communication et ressources humaines ; la gestion de la trésorerie du groupe, ainsi que la réalisation d'avances, de financements et de garanties au profit des sociétés du groupe, dans le respect de la réglementation applicable ; l'acquisition, la détention, la gestion, l'exploitation et la cession de toutes marques, enseignes, noms commerciaux, concepts, droits de propriété intellectuelle et autres actifs incorporels.",
+      "address": "40 rue le Val de l'Eau",
+      "city": "Saint-Sulpice",
+      "postalCode": "60430",
+      "dirigeants": [
+        {
+          "name": "Magali DECAUX",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:00:48.065Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Tech & Logiciel",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=LES%20COURS%20MALINS%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Magali%20DECAUX%20France",
+      "northDataUrl": "https://www.northdata.fr/LES%20COURS%20MALINS%2C%20Saint-Sulpice/Siren%20132988767",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:00:48.133Z",
+      "compliance": {
+        "status": "conditional",
+        "badge": "🟡 Éligible (KYB Renforcé)",
+        "tag": "🟡 KYB Renforcé",
+        "industry": "Holding & Gestion de Participations (Propre Compte)",
+        "color": "amber",
+        "reason": "Holding patrimoniale ou opérationnelle (sans gestion de fonds clients tiers) : nécessite l'organigramme de détention et l'identité des bénéficiaires effectifs (UBO).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 35,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_HDF_GE",
+        "regionLabel": "Nord & Grand Est",
+        "subCode": "60",
+        "subLabel": "Dépt 60"
+      }
+    },
+    {
+      "id": "FR-132999707",
+      "country": "FR",
+      "countryName": "France",
+      "name": "RANDAZZO RENOV'",
+      "registrationNumber": "132999707",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 1000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "Travaux de maçonnerie générale",
+      "address": "21 rue du Maréchal Foch",
+      "city": "Wavrin",
+      "postalCode": "59136",
+      "dirigeants": [
+        {
+          "name": "Giuseppe RANDAZZO",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:00:47.888Z",
+      "incorporationYear": "2026",
+      "activityCategory": "BTP & Construction",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=RANDAZZO%20RENOV%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Giuseppe%20RANDAZZO%20France",
+      "northDataUrl": "https://www.northdata.fr/RANDAZZO%20RENOV'%2C%20Wavrin/Siren%20132999707",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:00:48.064Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "BTP & Construction",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 15,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_HDF_GE",
+        "regionLabel": "Nord & Grand Est",
+        "subCode": "59",
+        "subLabel": "Dépt 59"
+      }
+    },
+    {
+      "id": "FR-132828369",
+      "country": "FR",
+      "countryName": "France",
+      "name": "RP FINANCES",
+      "registrationNumber": "132828369",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 10000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "la prise de tous intérêts et participations par tous moyens, apports, souscriptions, achats de toutes valeurs mobilières, parts sociales, actions, obligations et de tous droits sociaux dans toutes sociétés ; la détention, la gestion, le contrôle, l'administration et la mise en valeur de la propriété, la nue-propriété ou l'usufruit de toutes valeurs mobilières, parts sociales, actions, obligations et de tous droits sociaux dans toutes sociétés ; la prise de tout mandat social au sein de toute personne morale dans laquelle elle détient des intérêts ou participations ; la détermination et la mise en œuvre de la politique générale du groupe et l'animation des sociétés qu'elle contrôle en participant activement à la définition de leurs objectifs et de leur politique économique ; la prestation de services de conseil et d'assistance dans les domaines commerciaux, financiers, comptables, juridiques, fiscaux, techniques, administratifs, informatiques et technologiques, la négociation de tous types de contrats, la réalisation de tout autre prestation de services ; l'acquisition, par voie d'achat ou d'apport, la mise en valeur par exploitation, location, construction, l'amélioration, l'administration, la prise à bail, avec ou sans promesse de vente, l'aliénation occasionnelle en totalité ou en partie, sous forme de vente, d'échange ou d'apport en société, de tous immeubles bâtis ou non bâtis ; l'octroi de toutes cautions, garanties et plus généralement toutes opérations autorisées aux termes de l'article l.511-7 3ème du code monétaire et financier ; toutes opérations quelconques contribuant à la réalisation de cet objet.",
+      "address": "866 Rue de l'Etang",
+      "city": "Marly",
+      "postalCode": "57155",
+      "dirigeants": [
+        {
+          "name": "Herve GASPARD",
+          "role": "Président de SAS (via holding LONEOM)",
+          "birthYear": "1967",
+          "isPrimary": true
+        },
+        {
+          "name": "Christelle GASPARD",
+          "role": "Directeur Général (via holding LONEOM)",
+          "birthYear": "1969",
+          "isPrimary": false
+        }
+      ],
+      "corporateLinks": [
+        {
+          "name": "LONEOM",
+          "legalForm": "Holding / Personne Morale",
+          "shareCapital": 50000,
+          "activity": "Société mère / Mandataire (Président)",
+          "roleHeld": "Président (Personne Morale)",
+          "city": "France"
+        }
+      ],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:00:47.585Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Holding & Participations",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "Christelle GASPARD",
+        "role": "Directeur Général (via holding LONEOM)",
+        "isEstimated": false,
+        "linkedinSearchUrl": "https://www.linkedin.com/search/results/people/?keywords=Christelle%20GASPARD%20RP%20FINANCES"
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=RP%20FINANCES%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Herve%20GASPARD%20France",
+      "northDataUrl": "https://www.northdata.fr/RP%20FINANCES%2C%20Marly/Siren%20132828369",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:00:47.887Z",
+      "compliance": {
+        "status": "conditional",
+        "badge": "🟡 Éligible (KYB Renforcé)",
+        "tag": "🟡 KYB Renforcé",
+        "industry": "Holding & Gestion de Participations (Propre Compte)",
+        "color": "amber",
+        "reason": "Holding patrimoniale ou opérationnelle (sans gestion de fonds clients tiers) : nécessite l'organigramme de détention et l'identité des bénéficiaires effectifs (UBO).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 32,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_HDF_GE",
+        "regionLabel": "Nord & Grand Est",
+        "subCode": "57",
+        "subLabel": "Dépt 57"
+      }
+    },
+    {
+      "id": "FR-133456905",
+      "country": "FR",
+      "countryName": "France",
+      "name": "SAS AROR",
+      "registrationNumber": "133456905",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 10000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "la prise de participation au capital de toutes sociétés existantes ou nouvelles et la gestion de ces participations ; l'exercice de tous droits et obligations attachés auxdits titres ; la fourniture de prestations de services et d'assistance notamment en matière financière, comptable, administrative, informatique, juridique, commerciale et de contrôle de gestion, au profit des sociétés contrôlées et des sociétés dans lesquelles la société détient une participation ; la mise en œuvre de la politique générale du groupe constituée par la société et ses filiales et l'animation des sociétés qu'elle contrôle exclusivement ou conjointement ou sur lesquelles elle exerce une influence notable.",
+      "address": "4 Place de la République",
+      "city": "Vannes",
+      "postalCode": "56000",
+      "dirigeants": [
+        {
+          "name": "Olivier ARAY SAFERRAND LOUIS",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:00:46.342Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Tech & Logiciel",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=AROR%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Olivier%20ARAY%20SAFERRAND%20LOUIS%20France",
+      "northDataUrl": "https://www.northdata.fr/SAS%20AROR%2C%20Vannes/Siren%20133456905",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:00:47.222Z",
+      "compliance": {
+        "status": "conditional",
+        "badge": "🟡 Éligible (KYB Renforcé)",
+        "tag": "🟡 KYB Renforcé",
+        "industry": "Holding & Gestion de Participations (Propre Compte)",
+        "color": "amber",
+        "reason": "Holding patrimoniale ou opérationnelle (sans gestion de fonds clients tiers) : nécessite l'organigramme de détention et l'identité des bénéficiaires effectifs (UBO).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 35,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_OUEST",
+        "regionLabel": "Grand Ouest & Centre",
+        "subCode": "56",
+        "subLabel": "Dépt 56"
+      }
+    },
+    {
+      "id": "FR-132763228",
+      "country": "FR",
+      "countryName": "France",
+      "name": "MALICE INVEST",
+      "registrationNumber": "132763228",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 990000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "détention, acquisition, vente, échange de droits sociaux ou titres de sociétés quel que soit leur objet social et leur nationalité, gestion, mise en valeur ainsi que toutes opérations juridiques ayant pour objet des droits sociaux ou des titres, en france comme à l'étranger, directement ou par l'intermédiaire de sociétés ayant le même objet ; investissement, gestion et optimisation, que ce soit de manière directe ou indirecte, de tout patrimoine mobilier et immobilier et de tout portefeuille de valeurs mobilières ; prestation de services en matière informatique, administrative, financière et comptable, de marketing, de documentation et de recherche ; administration et animation des sociétés contrôlées",
+      "address": "52 Rue de la Garonne",
+      "city": "Le Passage",
+      "postalCode": "47520",
+      "dirigeants": [
+        {
+          "name": "Marilyn MARTINEZ",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:00:46.264Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Tech & Logiciel",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=MALICE%20INVEST%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Marilyn%20MARTINEZ%20France",
+      "northDataUrl": "https://www.northdata.fr/MALICE%20INVEST%2C%20Le%20Passage/Siren%20132763228",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:00:46.328Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Tech & Logiciel",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "medium",
+        "score": 55,
+        "badge": "🌐 FX Modéré (EUR/USD)",
+        "shortBadge": "🌐 FX Modéré",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Secteur Tech / SaaS : facturation d'infrastructures Cloud & outils logiciels en USD + scalabilité internationale",
+          "Capital social élevé (990 000 €) indiquant un fort volume de trésorerie"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_NAQ",
+        "regionLabel": "Nouvelle-Aquitaine",
+        "subCode": "47",
+        "subLabel": "Dépt 47"
+      }
+    },
+    {
+      "id": "FR-133373670",
+      "country": "FR",
+      "countryName": "France",
+      "name": "PENICHE SPECTACLE",
+      "registrationNumber": "133373670",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SARL / EURL",
+      "shareCapital": 1000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "l'organisation de prestations événementielles, culturelles et touristiques à bord de péniches, comprenant notamment l'organisation de réceptions, d'événements privés et professionnels, de projections, d'expositions et d'animations culturelles. l'exploitation de tous lieux de loisirs et d'animation comprenant l'exploitation de manèges et tout autre mode d'animation existant ou à créer. la location de salles de réunion, de réception, de résidences artistiques. restauration, salon de thé, sans vente de boissons alcoolisées.",
+      "address": "9 Rue du Pré du Bois",
+      "city": "Rennes",
+      "postalCode": "35000",
+      "dirigeants": [
+        {
+          "name": "Adrien MASCLET",
+          "role": "Gérant",
+          "isPrimary": true
+        },
+        {
+          "name": "Thibault MASCLET",
+          "role": "Gérant",
+          "isPrimary": false
+        },
+        {
+          "name": "Régis MASCLET",
+          "role": "Gérant",
+          "isPrimary": false
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:00:43.526Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Commerce & E-Commerce",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "Thibault MASCLET",
+        "role": "Gérant",
+        "isEstimated": false,
+        "linkedinSearchUrl": "https://www.linkedin.com/search/results/people/?keywords=Thibault%20MASCLET%20PENICHE%20SPECTACLE"
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=PENICHE%20SPECTACLE%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Adrien%20MASCLET%20France",
+      "northDataUrl": "https://www.northdata.fr/PENICHE%20SPECTACLE%2C%20Rennes/Siren%20133373670",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:00:44.768Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Commerce & E-Commerce",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "medium",
+        "score": 45,
+        "badge": "🌐 FX Modéré (EUR/USD)",
+        "shortBadge": "🌐 FX Modéré",
+        "currencies": [
+          "EUR",
+          "USD",
+          "GBP"
+        ],
+        "reasons": [
+          "E-Commerce & Distribution : encaissements clients multi-devises et achats fournisseurs hors zone Euro"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_OUEST",
+        "regionLabel": "Grand Ouest & Centre",
+        "subCode": "35",
+        "subLabel": "Dépt 35"
+      }
+    },
+    {
+      "id": "FR-133479667",
+      "country": "FR",
+      "countryName": "France",
+      "name": "TERRE FRANCHE",
+      "registrationNumber": "133479667",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 5000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "la conception, la formulation, la recherche et le développement, la fabrication et la sous-traitance de fabrication de produits alimentaires, de compléments alimentaires et de denrées destinées à l'alimentation sportive et au bien-être, notamment de barres protéinées et de tous produits de nutrition ; l'achat, l'importation, l'exportation, le conditionnement, le stockage, la logistique, la distribution et la vente en gros comme au détail desdits produits, par tous moyens et sur tous supports, notamment par commerce électronique, vente à distance, vente directe, abonnement, marketplaces et réseaux de distribution physiques ; la production, la réalisation, l'édition et la diffusion de contenus audiovisuels, photographiques, sonores et éditoriaux, sur tous supports et tous réseaux de diffusion, aux fins de communication, de promotion de la marque, de démonstration des produits et de développement d'audience ; l'acquisition, l'installation, l'aménagement, l'entretien, l'exploitation et la mise à disposition de tous équipements et installations sportives, de studios, plateaux et décors de tournage, destinés à la production des contenus de la société ainsi qu'à l'essai, la démonstration et la mise en situation de ses produits ; la création, l'acquisition, le dépôt, l'exploitation, la concession et la mise en valeur de toutes marques, noms de domaine, dessins et modèles, contenus éditoriaux, photographiques et audiovisuels, et de tous droits de propriété intellectuelle se rapportant à ces activités ; l'édition de contenus, la communication, le marketing digital et le conseil se rattachant directement à l'objet ci-dessus ; la prise de participation, par tous moyens, dans toutes sociétés ou entreprises françaises ou étrangères ayant un objet similaire ou connexe",
+      "address": "32b Rue des Villas",
+      "city": "Le Bouscat",
+      "postalCode": "33110",
+      "dirigeants": [
+        {
+          "name": "Tala COLLAS",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:00:42.199Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Transport & Logistique",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=TERRE%20FRANCHE%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Tala%20COLLAS%20France",
+      "northDataUrl": "https://www.northdata.fr/TERRE%20FRANCHE%2C%20Le%20Bouscat/Siren%20133479667",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:00:43.525Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Transport & Logistique",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 35,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_NAQ",
+        "regionLabel": "Nouvelle-Aquitaine",
+        "subCode": "33",
+        "subLabel": "Dépt 33"
+      }
+    },
+    {
+      "id": "FR-133530972",
+      "country": "FR",
+      "countryName": "France",
+      "name": "SPEED AUTO",
+      "registrationNumber": "133530972",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 10000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "la réparation et entretien de véhicules automobiles vl et pl",
+      "address": "22 Route de Libourne",
+      "city": "Saint-Loubès",
+      "postalCode": "33450",
+      "dirigeants": [
+        {
+          "name": "Ahmed LAMRI",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:00:40.573Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Services B2B",
+      "website": "https://speedauto.fr",
+      "websiteStatus": "Certifié SSL & Contenu Vérifié",
+      "domain": "speedauto.fr",
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": "+33 1 48 44 44 44",
+      "phoneSource": "Site internet officiel (speedauto.fr)",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=SPEED%20AUTO%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Ahmed%20LAMRI%20France",
+      "northDataUrl": "https://www.northdata.fr/SPEED%20AUTO%2C%20Saint-Loub%C3%A8s/Siren%20133530972",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 85,
+        "level": "high",
+        "label": "Élevée (Prêt à prospecter)",
+        "color": "emerald",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Site web officiel actif & anti-homonyme vérifié",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 85,
+      "enrichedAt": "2026-12-04T05:00:42.197Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Services B2B",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 15,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_NAQ",
+        "regionLabel": "Nouvelle-Aquitaine",
+        "subCode": "33",
+        "subLabel": "Dépt 33"
+      }
+    },
+    {
+      "id": "FR-133292177",
+      "country": "FR",
+      "countryName": "France",
+      "name": "VOLTE",
+      "registrationNumber": "133292177",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 50000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "La prise de participations dans toutes sociétés ou groupements français ou étrangers, quelle qu'en soit la nature juridique ou l'objet, par voie d'acquisition de parts ou d'actions, souscription, apport ou autrement. La gestion Desdites participations. Généralement la souscription, l'achat, la détention, l'administration, la gestion, la vente ou l'échange de toutes valeurs mobilières. Toutes prestations de services, notamment d'ordre administratif, comptable, informatique, juridique, financier et commercial, au profit de ses filiales et sous-filiales. L'octroi de toutes cautions ou garanties au profit de toute société de son groupe ou dans le cadre de l'activité normale de toutes sociétés de son groupe ; les opérations de trésorerie autorisées par l'article L. 511-7, I, 3° du Code monétaire et financier, avec des sociétés ayant avec elle, directement ou indirectement, des liens de capital conférant à l'une des entreprises liées un pouvoir de contrôle effectif sur les autres. L'achat, la vente, la prise à bail, la location, la gérance, la participation directe ou indirecte par tous moyens ou sous quelque forme que ce soit, à toutes entreprises et à toutes sociétés créées ou à créer, ayant le même objet ou un objet similaire ou connexe. Et plus généralement toutes opérations industrielles, commerciales, financières, mobilières ou immobilières pouvant se rattacher directement ou indirectement à l'objet social ci-dessus spécifié ou à tout autre objet similaire ou connexe.",
+      "address": "2 chemin de Catala",
+      "city": "Toulouse",
+      "postalCode": "31100",
+      "dirigeants": [
+        {
+          "name": "Mathieu BOUDOT",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:00:39.021Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Holding & Participations",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=VOLTE%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Mathieu%20BOUDOT%20France",
+      "northDataUrl": "https://www.northdata.fr/VOLTE%2C%20Toulouse/Siren%20133292177",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:00:40.572Z",
+      "compliance": {
+        "status": "conditional",
+        "badge": "🟡 Éligible (KYB Renforcé)",
+        "tag": "🟡 KYB Renforcé",
+        "industry": "Holding & Gestion de Participations (Propre Compte)",
+        "color": "amber",
+        "reason": "Holding patrimoniale ou opérationnelle (sans gestion de fonds clients tiers) : nécessite l'organigramme de détention et l'identité des bénéficiaires effectifs (UBO).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 32,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_OCC",
+        "regionLabel": "Occitanie",
+        "subCode": "31",
+        "subLabel": "Dépt 31"
+      }
+    },
+    {
+      "id": "FR-133611525",
+      "country": "FR",
+      "countryName": "France",
+      "name": "AR FAMILH",
+      "registrationNumber": "133611525",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 10000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "la société a pour objet, directement ou indirectement : - l'activité de holding et la prise de tous intérêts et participations, sous quelque forme que ce soit, dans toutes sociétés ou entreprises, françaises ou étrangères, existantes ou à créer, par tous moyens, notamment par voie de création, d'acquisition, d'apport, de souscription, d'achat de titres ou droits sociaux, de fusion, alliance, groupement d'intérêts économiques, de scission ou autrement ; - la réalisation de prestations de services dans le domaine administratif, juridique, comptable et financier au profit des sociétés dans lesquelles elle détient une participation directe ou indirecte ; - l'animation, la stratégie, la conduite et la coordination des activités économiques du groupe de sociétés dont elle fait partie le cas échéant ; - l'octroi aux entreprises et sociétés dans lesquelles elle possède des intérêts directs ou indirects, de prêts, avances ou garanties, notamment à titre de caution, sous réserve du respect de la législation bancaire sur le crédit et les garanties ; - et, généralement, toutes opérations financières, industrielles, commerciales, mobilières ou immobilières se rattachant ou concourant directement ou indirectement à la réalisation des activités ci-dessus ou susceptibles d'en faciliter l'extension ou le développement.",
+      "address": "151 Impasse des Courlis",
+      "city": "Kerlouan",
+      "postalCode": "29890",
+      "dirigeants": [
+        {
+          "name": "Jean-Baptiste GUILLOU",
+          "role": "Président",
+          "isPrimary": true
+        },
+        {
+          "name": "Eolia GUILLOU",
+          "role": "Directeur général",
+          "isPrimary": false
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:00:38.846Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Holding & Participations",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "Eolia GUILLOU",
+        "role": "Directeur général",
+        "isEstimated": false,
+        "linkedinSearchUrl": "https://www.linkedin.com/search/results/people/?keywords=Eolia%20GUILLOU%20AR%20FAMILH"
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=AR%20FAMILH%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Jean-Baptiste%20GUILLOU%20France",
+      "northDataUrl": "https://www.northdata.fr/AR%20FAMILH%2C%20Kerlouan/Siren%20133611525",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:00:39.021Z",
+      "compliance": {
+        "status": "conditional",
+        "badge": "🟡 Éligible (KYB Renforcé)",
+        "tag": "🟡 KYB Renforcé",
+        "industry": "Holding & Gestion de Participations (Propre Compte)",
+        "color": "amber",
+        "reason": "Holding patrimoniale ou opérationnelle (sans gestion de fonds clients tiers) : nécessite l'organigramme de détention et l'identité des bénéficiaires effectifs (UBO).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 32,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_OUEST",
+        "regionLabel": "Grand Ouest & Centre",
+        "subCode": "29",
+        "subLabel": "Dépt 29"
+      }
+    },
+    {
+      "id": "FR-133501973",
+      "country": "FR",
+      "countryName": "France",
+      "name": "SOCCER SPORTS",
+      "registrationNumber": "133501973",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 1000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "la gestion d'installations sportives, notamment de padel et de football en salle; l'exploitation, la gestion et la location de salle à usage sportif, récréatif, événementiel ou de loisirs; la vente de produits et services accessoires à ces activités, notamment boissons non alcoolisées, petite restauration, équipements sportifs, animation et organisation d'événements ; et toutes opérations se rattachant directement ou indirectement à cet objet ou susceptibles d'en faciliter la réalisation.",
+      "address": "4 Allée de la Palun",
+      "city": "Marignane",
+      "postalCode": "13700",
+      "dirigeants": [
+        {
+          "name": "Yanis KHARCHI",
+          "role": "Président",
+          "isPrimary": true
+        },
+        {
+          "name": "Mohamed-Bahidj FANTOLINI",
+          "role": "Directeur général",
+          "isPrimary": false
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:00:38.447Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Consulting & Conseil",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "Mohamed-Bahidj FANTOLINI",
+        "role": "Directeur général",
+        "isEstimated": false,
+        "linkedinSearchUrl": "https://www.linkedin.com/search/results/people/?keywords=Mohamed-Bahidj%20FANTOLINI%20SOCCER%20SPORTS"
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=SOCCER%20SPORTS%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Yanis%20KHARCHI%20France",
+      "northDataUrl": "https://www.northdata.fr/SOCCER%20SPORTS%2C%20Marignane/Siren%20133501973",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:00:38.846Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Consulting & Conseil",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 32,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_PACA",
+        "regionLabel": "PACA & Côte d'Azur",
+        "subCode": "13",
+        "subLabel": "Dépt 13"
+      }
+    },
+    {
+      "id": "FR-133408914",
+      "country": "FR",
+      "countryName": "France",
+      "name": "LIVAND",
+      "registrationNumber": "133408914",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 1000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "le conseil, l'accompagnement et la prestation de services en matière de direction commerciale et marketing externalisée, de stratégie commerciale, de développement des ventes, de développement de réseaux et de développement d'affaires, notamment dans les secteurs de la santé, de la pharmacie, de la parapharmacie et du bien-être, ainsi que dans tous autres secteurs d'activité.",
+      "address": "618 Chemin de Bon Rencontre",
+      "city": "Allauch",
+      "postalCode": "13190",
+      "dirigeants": [
+        {
+          "name": "Christophe PERGET",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:00:38.131Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Consulting & Conseil",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=LIVAND%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Christophe%20PERGET%20France",
+      "northDataUrl": "https://www.northdata.fr/LIVAND%2C%20Allauch/Siren%20133408914",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:00:38.447Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Consulting & Conseil",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 22,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_PACA",
+        "regionLabel": "PACA & Côte d'Azur",
+        "subCode": "13",
+        "subLabel": "Dépt 13"
+      }
+    },
+    {
+      "id": "FR-133541268",
+      "country": "FR",
+      "countryName": "France",
+      "name": "Tiffanie et ses Bonbons",
+      "registrationNumber": "133541268",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SARL / EURL",
+      "shareCapital": 3000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "Conseil, commerce et services aux entreprises",
+      "address": "21 Rue Jean Jaurès",
+      "city": "Veynes",
+      "postalCode": "05400",
+      "dirigeants": [
+        {
+          "name": "Tiffanie GIRAUD",
+          "role": "Gérant",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:00:38.064Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Consulting & Conseil",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=Tiffanie%20et%20ses%20Bonbons%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Tiffanie%20GIRAUD%20France",
+      "northDataUrl": "https://www.northdata.fr/Tiffanie%20et%20ses%20Bonbons%2C%20Veynes/Siren%20133541268",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:00:38.130Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Consulting & Conseil",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 22,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_PACA",
+        "regionLabel": "PACA & Côte d'Azur",
+        "subCode": "05",
+        "subLabel": "Dépt 05"
+      }
+    },
+    {
+      "id": "FR-133496687",
+      "country": "FR",
+      "countryName": "France",
+      "name": "KF LAON",
+      "registrationNumber": "133496687",
+      "incorporationDate": "2026-12-03",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 500,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "restauration de type rapide sur place à emporter ou en livraison sans vente de boissons alcoolisées.",
+      "address": "18 Rue du Bourg",
+      "city": "Laon",
+      "postalCode": "02000",
+      "dirigeants": [
+        {
+          "name": "Hakim HEDROUG",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-04T05:00:37.983Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Transport & Logistique",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=KF%20LAON%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Hakim%20HEDROUG%20France",
+      "northDataUrl": "https://www.northdata.fr/KF%20LAON%2C%20Laon/Siren%20133496687",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-04T05:00:38.058Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Transport & Logistique",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 15,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_HDF_GE",
+        "regionLabel": "Nord & Grand Est",
+        "subCode": "02",
+        "subLabel": "Dépt 02"
+      }
+    },
+    {
       "id": "CH-CHE254969825",
       "country": "CH",
       "countryName": "Suisse",
@@ -959341,6 +963328,17 @@
   ],
   "syncLogs": [
     {
+      "date": "2026-12-04T05:01:26.143Z",
+      "status": "success",
+      "recordsFetched": 33,
+      "recordsAdded": 33,
+      "recordsUpdated": 0,
+      "totalDatabase": 15475,
+      "durationSeconds": 52.8,
+      "errors": null,
+      "country": "ALL"
+    },
+    {
       "date": "2026-12-03T03:32:00.623Z",
       "status": "success",
       "recordsFetched": 39,
@@ -959441,13 +963439,13 @@
     }
   ],
   "lastSync": {
-    "date": "2026-12-03T03:32:00.623Z",
+    "date": "2026-12-04T05:01:26.143Z",
     "status": "success",
-    "recordsFetched": 39,
-    "recordsAdded": 39,
+    "recordsFetched": 33,
+    "recordsAdded": 33,
     "recordsUpdated": 0,
-    "totalDatabase": 15442,
-    "durationSeconds": 50.2,
+    "totalDatabase": 15475,
+    "durationSeconds": 52.8,
     "errors": null,
     "country": "ALL"
   },
