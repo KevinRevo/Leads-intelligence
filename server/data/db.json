@@ -1,6 +1,2645 @@
 {
   "companies": [
     {
+      "id": "FR-133675785",
+      "country": "FR",
+      "countryName": "France",
+      "name": "Stand By 2",
+      "registrationNumber": "133675785",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 1,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "Conseil, commerce et services aux entreprises",
+      "address": "14 rue Magellan",
+      "city": "Paris",
+      "postalCode": "75008",
+      "dirigeants": [
+        {
+          "name": "Franck NAMY",
+          "role": "Président de SAS (via holding SCUTUM)",
+          "birthYear": "1965",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [
+        {
+          "name": "SCUTUM",
+          "legalForm": "Holding / Personne Morale",
+          "shareCapital": 50000,
+          "activity": "Société mère / Mandataire (Président)",
+          "roleHeld": "Président (Personne Morale)",
+          "city": "France"
+        }
+      ],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:50.319Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Consulting & Conseil",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=Stand%20By%202%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Franck%20NAMY%20France",
+      "northDataUrl": "https://www.northdata.fr/Stand%20By%202%2C%20Paris/Siren%20133675785",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:50.387Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Consulting & Conseil",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "medium",
+        "score": 47,
+        "badge": "🌐 FX Modéré (EUR/USD)",
+        "shortBadge": "🌐 FX Modéré",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Pôle économique à forte ouverture internationale (Dépt 75)",
+          "Conseil B2B & Holding : honoraires internationaux et gestion de trésorerie multi-devises"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_IDF",
+        "regionLabel": "Île-de-France (Paris & RP)",
+        "subCode": "75",
+        "subLabel": "Dépt 75"
+      }
+    },
+    {
+      "id": "FR-133585950",
+      "country": "FR",
+      "countryName": "France",
+      "name": "SB Invest",
+      "registrationNumber": "133585950",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 10000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "Acquisition et cession de tous biens immobiliers, possession et administration par bail, location ou autrement Desdits biens et de tous immeubles, toute gestion locative des biens dont elle est ou pourra devenir propriétaire ; acquisition, exploitation de tous fonds de commerce d'hôtel et toutes prestations liées à cette activité",
+      "address": "34 rue Pierre Demours",
+      "city": "Paris",
+      "postalCode": "75017",
+      "dirigeants": [
+        {
+          "name": "Didier BENAYOUN",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:46.201Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Restauration & Hôtellerie",
+      "website": "https://sb-invest.com",
+      "websiteStatus": "Certifié SSL & Contenu Vérifié",
+      "domain": "sb-invest.com",
+      "emails": [
+        {
+          "email": "didier.benayoun@sb-invest.com",
+          "type": "Nominatif Dirigeant (MX vérifié)",
+          "confidence": 90,
+          "recommended": true
+        },
+        {
+          "email": "contact@sb-invest.com",
+          "type": "Standard Direction (MX vérifié)",
+          "confidence": 80,
+          "recommended": false
+        }
+      ],
+      "bestEmail": "didier.benayoun@sb-invest.com",
+      "emailSource": "Serveur Mail MX Actif (sb-invest.com)",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=SB%20Invest%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Didier%20BENAYOUN%20France",
+      "northDataUrl": "https://www.northdata.fr/SB%20Invest%2C%20Paris/Siren%20133585950",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 100,
+        "level": "high",
+        "label": "Élevée (Prêt à prospecter)",
+        "color": "emerald",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Site web officiel actif & anti-homonyme vérifié",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Serveur de messagerie MX opérationnel",
+            "pts": 15,
+            "ok": true
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 100,
+      "enrichedAt": "2026-12-13T18:53:49.626Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Restauration & Hôtellerie",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "medium",
+        "score": 45,
+        "badge": "🌐 FX Modéré (EUR/USD)",
+        "shortBadge": "🌐 FX Modéré",
+        "currencies": [
+          "EUR",
+          "USD",
+          "CHF",
+          "GBP"
+        ],
+        "reasons": [
+          "Pôle économique à forte ouverture internationale (Dépt 75)",
+          "Hôtellerie, Tourisme & Conciergerie : clientèle internationale (encaissements USD, CHF, GBP)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_IDF",
+        "regionLabel": "Île-de-France (Paris & RP)",
+        "subCode": "75",
+        "subLabel": "Dépt 75"
+      }
+    },
+    {
+      "id": "FR-133683870",
+      "country": "FR",
+      "countryName": "France",
+      "name": "Pandaway Group",
+      "registrationNumber": "133683870",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 5000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "L'exploitation de véhicules de transport avec chauffeur (Vtc), L'achat, la vente, le négoce, l'importation, l'exportation et la location sans chauffeur de tous véhicules motorisés ou non, neufs ou d'occasion ; La fourniture de prestations de conciergerie, d'assistance, d'accueil, de réservation, d'organisation et de coordination de déplacements et de services liés au transport de personnes.",
+      "address": "33 rue de la Bienfaisance",
+      "city": "Paris",
+      "postalCode": "75008",
+      "dirigeants": [
+        {
+          "name": "Soufiane BOUTAHAR",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:44.483Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Transport & Logistique",
+      "website": "https://pandawaygroup.com",
+      "websiteStatus": "Certifié SSL & Contenu Vérifié",
+      "domain": "pandawaygroup.com",
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": "+33 6 51 46 86 90",
+      "phoneSource": "Site internet officiel (pandawaygroup.com)",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=Pandaway%20Group%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Soufiane%20BOUTAHAR%20France",
+      "northDataUrl": "https://www.northdata.fr/Pandaway%20Group%2C%20Paris/Siren%20133683870",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 85,
+        "level": "high",
+        "label": "Élevée (Prêt à prospecter)",
+        "color": "emerald",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Site web officiel actif & anti-homonyme vérifié",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 85,
+      "enrichedAt": "2026-12-13T18:53:46.201Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Transport & Logistique",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 60,
+        "badge": "💱 Fort Potentiel FX (EUR/USD/CNY)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "EUR",
+          "USD",
+          "CNY",
+          "GBP"
+        ],
+        "reasons": [
+          "Pôle économique à forte ouverture internationale (Dépt 75)",
+          "Activité d'Import-Export / Négoce international : paiements fournisseurs récurrents en USD, EUR, GBP ou CNY"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_IDF",
+        "regionLabel": "Île-de-France (Paris & RP)",
+        "subCode": "75",
+        "subLabel": "Dépt 75"
+      }
+    },
+    {
+      "id": "FR-133584482",
+      "country": "FR",
+      "countryName": "France",
+      "name": "MIRNAK",
+      "registrationNumber": "133584482",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 27080,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "La prise de tous intérêts et participation, par tous moyens et sous quelque forme que ce soit, dans toutes sociétés, affaires ou entreprises notamment par voie d'acquisition, de création de sociétés nouvelles ; d'apports, de fusion, sociétés en participation, ou groupement d'intérêt économique, ainsi que l'administration, la gestion, l'animation et le contrôle de ces intérêts et participations (dans tous les secteurs). L'exercice de tous mandats sociaux ; La détermination, la mise en oeuvre et le suivi de la politique générale et des orientations stratégiques du groupe, formé par la Société et les sociétés qu'elle contrôle au sens de l'article L.233-3 du code de commerce, l'animation des sociétés qu'elle contrôle exclusivement ou conjointement ou sur lesquelles elle exerce une influence notable en participant activement à la définition de leurs objectifs et de leur politique économique et stratégique ; a titre purement interne, la fourniture de services spécifiques, administratifs, juridiques, comptables, financiers et immobiliers au profit de ses filiales ou sous filiales ; Plus généralement, toutes opérations de quelque nature qu'elles soient, se rattachant directement ou indirectement à l'objet social ou à tous objets similaires, connexes ou complémentaires, susceptibles d'en faciliter la réalisation ou l'extension.",
+      "address": "6 rue Stanislas",
+      "city": "Paris",
+      "postalCode": "75006",
+      "dirigeants": [
+        {
+          "name": "Maneli MIRKHAN",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:43.383Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Holding & Participations",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=MIRNAK%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Maneli%20MIRKHAN%20France",
+      "northDataUrl": "https://www.northdata.fr/MIRNAK%2C%20Paris/Siren%20133584482",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:44.483Z",
+      "compliance": {
+        "status": "conditional",
+        "badge": "🟡 Éligible (KYB Renforcé)",
+        "tag": "🟡 KYB Renforcé",
+        "industry": "Holding & Gestion de Participations (Propre Compte)",
+        "color": "amber",
+        "reason": "Holding patrimoniale ou opérationnelle (sans gestion de fonds clients tiers) : nécessite l'organigramme de détention et l'identité des bénéficiaires effectifs (UBO).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "medium",
+        "score": 47,
+        "badge": "🌐 FX Modéré (EUR/USD)",
+        "shortBadge": "🌐 FX Modéré",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Pôle économique à forte ouverture internationale (Dépt 75)",
+          "Conseil B2B & Holding : honoraires internationaux et gestion de trésorerie multi-devises"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_IDF",
+        "regionLabel": "Île-de-France (Paris & RP)",
+        "subCode": "75",
+        "subLabel": "Dépt 75"
+      }
+    },
+    {
+      "id": "FR-133695692",
+      "country": "FR",
+      "countryName": "France",
+      "name": "SARL GUGEBRI",
+      "registrationNumber": "133695692",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SARL / EURL",
+      "shareCapital": 2,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "Conseil, commerce et services aux entreprises",
+      "address": "1074 Route Départementale 925",
+      "city": "Grignon",
+      "postalCode": "73200",
+      "dirigeants": [
+        {
+          "name": "Sandrine BRIHIEZ",
+          "role": "Gérant",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:42.439Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Consulting & Conseil",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=GUGEBRI%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Sandrine%20BRIHIEZ%20France",
+      "northDataUrl": "https://www.northdata.fr/SARL%20GUGEBRI%2C%20Grignon/Siren%20133695692",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:42.506Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Consulting & Conseil",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 22,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_ARA",
+        "regionLabel": "Auvergne-Rhône-Alpes",
+        "subCode": "73",
+        "subLabel": "Dépt 73"
+      }
+    },
+    {
+      "id": "FR-133697839",
+      "country": "FR",
+      "countryName": "France",
+      "name": "climelis menuiseries",
+      "registrationNumber": "133697839",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 5000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "Travaux de menuiserie intérieure et extérieure, fabrication, fourniture, pose, installation, entretien et rénovation de menuiseries en bois, Pvc, aluminium et autres matériaux. Installation de portes, fenêtres, volets, portails, pergolas, vérandas et terrasses. Agencement intérieur et extérieur, fabrication et pose de mobiliers sur mesure.",
+      "address": "rue Kepler",
+      "city": "Saint-Laurent-Blangy",
+      "postalCode": "62223",
+      "dirigeants": [
+        {
+          "name": "Julien ORLOWIEZ",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:41.270Z",
+      "incorporationYear": "2026",
+      "activityCategory": "BTP & Construction",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=climelis%20menuiseries%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Julien%20ORLOWIEZ%20France",
+      "northDataUrl": "https://www.northdata.fr/climelis%20menuiseries%2C%20Saint-Laurent-Blangy/Siren%20133697839",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:41.339Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "BTP & Construction",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 25,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_HDF_GE",
+        "regionLabel": "Nord & Grand Est",
+        "subCode": "62",
+        "subLabel": "Dépt 62"
+      }
+    },
+    {
+      "id": "FR-133371856",
+      "country": "FR",
+      "countryName": "France",
+      "name": "IMPACK EUROPE",
+      "registrationNumber": "133371856",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 10000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "La Société a pour objet, en France comme à l'étranger, directement ou indirectement : - Toutes opérations commerciales et industrielles intéressant toutes les machines et installations et spécialement celles relatives aux industries graphiques et aux cartonnages - L'acquisition, l'exploitation, l'obtention, la location, la vente ou cession de tous brevets, certificats, procédés, licences, enseignes et marques de fabrique ou de distribution se rapportant à l'objet social - Et généralement toutes opérations financières, commerciales, industrielles, civiles, immobilières ou mobilières, pouvant se rattacher directement ou indirectement à l'objet social et à tous objets similaires ou connexes, ainsi qu'à tout patrimoine social",
+      "address": "2 rue Jacques Brel",
+      "city": "Saint-Herblain",
+      "postalCode": "44800",
+      "dirigeants": [
+        {
+          "name": "Mathieu TREMBLAY",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:41.205Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Services B2B",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=IMPACK%20EUROPE%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Mathieu%20TREMBLAY%20France",
+      "northDataUrl": "https://www.northdata.fr/IMPACK%20EUROPE%2C%20Saint-Herblain/Siren%20133371856",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:41.270Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Services B2B",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 35,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD",
+          "GBP"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_OUEST",
+        "regionLabel": "Grand Ouest & Centre",
+        "subCode": "44",
+        "subLabel": "Dépt 44"
+      }
+    },
+    {
+      "id": "FR-132950478",
+      "country": "FR",
+      "countryName": "France",
+      "name": "seed star",
+      "registrationNumber": "132950478",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 5000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "Développement et édition de logiciels. Création et exploitation d'une application dédiée au sport. Développement d'outils numériques destinés aux clubs, entraîneurs, joueurs et professionnels du sport. Création, production, édition et promotion de vidéos, podcasts. Location de matériel audiovisuel et sportif. Location de caméras vidéo, équipements de captation, systèmes d'analyse vidéo et capteurs destinés notamment à l'analyse et au suivi des performances sportives. Production, réalisation de vidéos et ingénierie audiovisuelle, captation et post-production de films, de vidéo et de programmes. Location en ligne et en magasin de matériel informatique ou web et tout autre produit lié. Conception de solutions financières innovantes, services de paiement électronique, de devises, courtage et gestion financière en ligne sans manipulation de fonds, ni de conseil personnalisé. Réseau social sportif. Création et exploitation d'une plateforme permettant aux joueurs, clubs, entraîneurs et professionnels de publier, partager et consulter des contenus vidéo et sportifs. Analyse vidéo et données sportives traitement et analyse de vidéos sportives. Collecte, traitement et mise à disposition de données relatives aux performances des joueurs et des équipes. Utilisation de capteurs et technologie de suivi de performances. Activités des producteurs ou promoteurs d'événements sportifs, disposant ou non de leurs propres installations. Conseil sportif et prestations aux clubs, accompagnement des clubs, associations, joueurs, entraîneurs et professionnels du sport dans les domaines de la performance, du recrutement, du scouting et de l'utilisation des technologies sportives. Scooting sportif : identification, observation et analyse de joueurs et de talents sportifs. Mise en relation entre joueurs, clubs, recruteurs et professionnels du football. Prestations de scouting et d'accompagnement sportif. Location de matériel audiovisuel et sportif. Location de caméras vidéo, équipements de captation, systèmes d'analyse vidéo et capteurs destinés notamment à l'analyse et au suivi des performances sportives. Programmation informatique, conseil et développement de sites internets, de logiciels et systèmes digitaux. Conception et réalisation de campagnes publicitaires et marketing et tout autre service destiné à attirer et fidéliser les consommateurs.",
+      "address": "4 Rue De la Libération",
+      "city": "L'Horme",
+      "postalCode": "42152",
+      "dirigeants": [
+        {
+          "name": "Lotfi DHAOUADI",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:39.512Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Tech & Logiciel",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=seed%20star%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Lotfi%20DHAOUADI%20France",
+      "northDataUrl": "https://www.northdata.fr/seed%20star%2C%20L'Horme/Siren%20132950478",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:41.204Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Tech & Logiciel",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 35,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_ARA",
+        "regionLabel": "Auvergne-Rhône-Alpes",
+        "subCode": "42",
+        "subLabel": "Dépt 42"
+      }
+    },
+    {
+      "id": "FR-133413120",
+      "country": "FR",
+      "countryName": "France",
+      "name": "FERNANDEZ INVEST",
+      "registrationNumber": "133413120",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 1000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "L'acquisition, la location, l'administration de biens et droits immobiliers, et toutes activités se rapportant directement ou indirectement à l'objet social ainsi défini.",
+      "address": "215 Chemin Du Charmey",
+      "city": "Saint-Galmier",
+      "postalCode": "42330",
+      "dirigeants": [
+        {
+          "name": "Benoît FERNANDEZ",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:39.448Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Services B2B",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=FERNANDEZ%20INVEST%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Beno%C3%AEt%20FERNANDEZ%20France",
+      "northDataUrl": "https://www.northdata.fr/FERNANDEZ%20INVEST%2C%20Saint-Galmier/Siren%20133413120",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:39.511Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Services B2B",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 22,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_ARA",
+        "regionLabel": "Auvergne-Rhône-Alpes",
+        "subCode": "42",
+        "subLabel": "Dépt 42"
+      }
+    },
+    {
+      "id": "FR-133317586",
+      "country": "FR",
+      "countryName": "France",
+      "name": "CVLC & CO",
+      "registrationNumber": "133317586",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SARL / EURL",
+      "shareCapital": 1000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "L'acquisition par apport, achat ou souscription d'actions, de parts sociales de sociétés commerciales ou civiles, de créances et d'immeubles. Leur gestion, la coordination de l'activité financières desdites sociétés, la création de tous services et la réalisation de toutes études susceptibles d'en favoriser le développement. La participation par tous moyens à toutes entreprises ou sociétés créées ou à créer pouvant se rattacher à cet objet, notamment par voie de sociétés nouvelles, d'apport, commandite, associations en participation. Toutes prestations de services concernant la gestion et l'administration de sociétés civiles ou commerciales.",
+      "address": "2 Allée de la Lichère",
+      "city": "L'Étrat",
+      "postalCode": "42580",
+      "dirigeants": [
+        {
+          "name": "Camille VILLAREALE",
+          "role": "Gérant",
+          "isPrimary": true
+        },
+        {
+          "name": "Lionel CUSTODIO",
+          "role": "Gérant",
+          "isPrimary": false
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:39.403Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Consulting & Conseil",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "Lionel CUSTODIO",
+        "role": "Gérant",
+        "isEstimated": false,
+        "linkedinSearchUrl": "https://www.linkedin.com/search/results/people/?keywords=Lionel%20CUSTODIO%20CVLC%20CO"
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=CVLC%20CO%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Camille%20VILLAREALE%20France",
+      "northDataUrl": "https://www.northdata.fr/CVLC%20%26%20CO%2C%20L'%C3%89trat/Siren%20133317586",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:39.447Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Consulting & Conseil",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 32,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_ARA",
+        "regionLabel": "Auvergne-Rhône-Alpes",
+        "subCode": "42",
+        "subLabel": "Dépt 42"
+      }
+    },
+    {
+      "id": "FR-133541169",
+      "country": "FR",
+      "countryName": "France",
+      "name": "5D PROPERTIES",
+      "registrationNumber": "133541169",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 1000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "Acquisition, gestion, location et cession de tous biens et droits immobiliers, location meublée, - entretien, maintenance, rénovation et travaux immobiliers, directement ou en sous traitance, conseil, assistance à maîtrise d'ouvrage et suivi de travaux, prestations techniques et gestion de projets immobiliers. Toutes opérations industrielles et commerciales se rapportant à : la création, l'acquisition, la location, la prise en location-gérance de tous fonds de commerce, la prise à bail, l'installation, l'exploitation de tous établissements, fonds de commerce, usines, ateliers, se rapportant à l'une ou l'autre des activités spécifiées ci-dessus ; la prise, l'acquisition, l'exploitation ou la cession de tous procédés, brevets et droits de propriété intellectuelle concernant ces activités ; la participation, directe ou indirecte, de la Société dans toutes opérations financières, mobilières ou immobilières ou entreprises commerciales ou industrielles pouvant se rattacher à l'objet social ou à tout objet similaire ou connexe ; toutes opérations quelconques contribuant à la réalisation de cet objet.",
+      "address": "16 Rue Salvador Allende",
+      "city": "La Talaudière",
+      "postalCode": "42350",
+      "dirigeants": [
+        {
+          "name": "Anne-Claire D'ARRAS",
+          "role": "Président",
+          "isPrimary": true
+        },
+        {
+          "name": "Jean-Maxime DORON",
+          "role": "Directeur général",
+          "isPrimary": false
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:39.340Z",
+      "incorporationYear": "2026",
+      "activityCategory": "BTP & Construction",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "Jean-Maxime DORON",
+        "role": "Directeur général",
+        "isEstimated": false,
+        "linkedinSearchUrl": "https://www.linkedin.com/search/results/people/?keywords=Jean-Maxime%20DORON%205D%20PROPERTIES"
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=5D%20PROPERTIES%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Anne-Claire%20D'ARRAS%20France",
+      "northDataUrl": "https://www.northdata.fr/5D%20PROPERTIES%2C%20La%20Talaudi%C3%A8re/Siren%20133541169",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:39.402Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "BTP & Construction",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 32,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_ARA",
+        "regionLabel": "Auvergne-Rhône-Alpes",
+        "subCode": "42",
+        "subLabel": "Dépt 42"
+      }
+    },
+    {
+      "id": "FR-133529123",
+      "country": "FR",
+      "countryName": "France",
+      "name": "SAS FALGUIERE ASSET",
+      "registrationNumber": "133529123",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 1000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "participation directe ou indirecte par voie de prise d'intérêts ou sous toutes autres formes ou modes, la gestion et le cas échéant la cession, dans toutes entités à créer ou existantes, sociétés commerciales, groupements ou autres, quelle que soit leur activité, y inclus toutes opérations annexes ou connexes et la réalisation de toutes opérations commerciales",
+      "address": "13 La Morandiere",
+      "city": "Combourg",
+      "postalCode": "35270",
+      "dirigeants": [
+        {
+          "name": "Séverine FALQUERHO",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:39.275Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Consulting & Conseil",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=FALGUIERE%20ASSET%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=S%C3%A9verine%20FALQUERHO%20France",
+      "northDataUrl": "https://www.northdata.fr/SAS%20FALGUIERE%20ASSET%2C%20Combourg/Siren%20133529123",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:39.340Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Consulting & Conseil",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 22,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_OUEST",
+        "regionLabel": "Grand Ouest & Centre",
+        "subCode": "35",
+        "subLabel": "Dépt 35"
+      }
+    },
+    {
+      "id": "FR-133688895",
+      "country": "FR",
+      "countryName": "France",
+      "name": "PHILIP ENERGIE",
+      "registrationNumber": "133688895",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SARL / EURL",
+      "shareCapital": 1000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "l'achat, le négoce, la distribution, la commercialisation, l'importation et l'exportation de bois sous toutes ses formes, et notamment de plaquettes forestières, bois déchiquetés, biomasse, bois d'énergie et produits dérivés.",
+      "address": "2 Rue des Orgueillous",
+      "city": "Saint-Mathieu-de-Tréviers",
+      "postalCode": "34270",
+      "dirigeants": [
+        {
+          "name": "Thibault PHILIP",
+          "role": "Gérant",
+          "isPrimary": true
+        },
+        {
+          "name": "Ugo PHILIP",
+          "role": "Gérant",
+          "isPrimary": false
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:39.206Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Import / Export",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "Ugo PHILIP",
+        "role": "Gérant",
+        "isEstimated": false,
+        "linkedinSearchUrl": "https://www.linkedin.com/search/results/people/?keywords=Ugo%20PHILIP%20PHILIP%20ENERGIE"
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=PHILIP%20ENERGIE%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Thibault%20PHILIP%20France",
+      "northDataUrl": "https://www.northdata.fr/PHILIP%20ENERGIE%2C%20Saint-Mathieu-de-Tr%C3%A9viers/Siren%20133688895",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:39.275Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Import / Export",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "medium",
+        "score": 55,
+        "badge": "🌐 FX Modéré (EUR/USD)",
+        "shortBadge": "🌐 FX Modéré",
+        "currencies": [
+          "EUR",
+          "USD",
+          "CNY",
+          "GBP"
+        ],
+        "reasons": [
+          "Activité d'Import-Export / Négoce international : paiements fournisseurs récurrents en USD, EUR, GBP ou CNY"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_OCC",
+        "regionLabel": "Occitanie",
+        "subCode": "34",
+        "subLabel": "Dépt 34"
+      }
+    },
+    {
+      "id": "FR-134010586",
+      "country": "FR",
+      "countryName": "France",
+      "name": "PERMELIA",
+      "registrationNumber": "134010586",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 1000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "la conception, le développement, l'exploitation et la commercialisation de services numériques et téléphoniques favorisant le lien social, les échanges conversationnels et intergénérationnels ; les services conversationnels utilisant notamment l'intelligence artificielle, la reconnaissance et la synthèse vocales ; l'accompagnement conversationnel des personnes âgées, isolées ou souhaitant transmettre leur histoire ; la collecte, l'organisation, la conservation et la restitution de souvenirs et récits de vie dans le respect des droits des personnes et de la réglementation ; l'édition de carnets de vie et de contenus physiques ou numériques ; la création, l'exploitation et la maintenance de logiciels, applications, plateformes et sites internet ; la vente de services par abonnement, licence ou prestation ponctuelle ; les partenariats commerciaux, institutionnels, associatifs et technologiques ; l'acquisition, la protection et l'exploitation de droits de propriété intellectuelle ; la prise de participations dans des entreprises liées à cet objet.",
+      "address": "194 Rue Senegonde",
+      "city": "Montpellier",
+      "postalCode": "34090",
+      "dirigeants": [
+        {
+          "name": "Olivier MARTIN",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:36.828Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Tech & Logiciel",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=PERMELIA%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Olivier%20MARTIN%20France",
+      "northDataUrl": "https://www.northdata.fr/PERMELIA%2C%20Montpellier/Siren%20134010586",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:39.206Z",
+      "compliance": {
+        "status": "conditional",
+        "badge": "🟡 Éligible (KYB Renforcé)",
+        "tag": "🟡 KYB Renforcé",
+        "industry": "Holding & Gestion de Participations (Propre Compte)",
+        "color": "amber",
+        "reason": "Holding patrimoniale ou opérationnelle (sans gestion de fonds clients tiers) : nécessite l'organigramme de détention et l'identité des bénéficiaires effectifs (UBO).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 35,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_OCC",
+        "regionLabel": "Occitanie",
+        "subCode": "34",
+        "subLabel": "Dépt 34"
+      }
+    },
+    {
+      "id": "FR-133925115",
+      "country": "FR",
+      "countryName": "France",
+      "name": "SARL ZOMALE",
+      "registrationNumber": "133925115",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SARL / EURL",
+      "shareCapital": 1000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "la prise de participation par achat, souscription ou apport de titres et valeurs mobilières dans toutes entités juridiques, - la gestion de portefeuilles de valeurs mobilières, ainsi que la réalisation de toutes prestations de services dans les domaines administratifs, financiers, techniques, informatiques et commerciaux au profit de ses filiales et participations",
+      "address": "la Varède",
+      "city": "Lunas-les-Châteaux",
+      "postalCode": "34650",
+      "dirigeants": [
+        {
+          "name": "Flavien DAUNAY",
+          "role": "Gérant",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:36.246Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Holding & Participations",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=ZOMALE%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Flavien%20DAUNAY%20France",
+      "northDataUrl": "https://www.northdata.fr/SARL%20ZOMALE%2C%20Lunas-les-Ch%C3%A2teaux/Siren%20133925115",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:36.827Z",
+      "compliance": {
+        "status": "conditional",
+        "badge": "🟡 Éligible (KYB Renforcé)",
+        "tag": "🟡 KYB Renforcé",
+        "industry": "Holding & Gestion de Participations (Propre Compte)",
+        "color": "amber",
+        "reason": "Holding patrimoniale ou opérationnelle (sans gestion de fonds clients tiers) : nécessite l'organigramme de détention et l'identité des bénéficiaires effectifs (UBO).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 22,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_OCC",
+        "regionLabel": "Occitanie",
+        "subCode": "34",
+        "subLabel": "Dépt 34"
+      }
+    },
+    {
+      "id": "FR-133865998",
+      "country": "FR",
+      "countryName": "France",
+      "name": "PRO G PARE - BRISE BY SM",
+      "registrationNumber": "133865998",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SARL / EURL",
+      "shareCapital": 1000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "la pose, le remplacement, la réparation de tous types de vitrages automobiles",
+      "address": "20b Chemin de Gassiot",
+      "city": "Avensan",
+      "postalCode": "33480",
+      "dirigeants": [
+        {
+          "name": "Kévin GRASSY",
+          "role": "Gérant",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:36.174Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Services B2B",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=PRO%20G%20PARE%20-%20BRISE%20BY%20SM%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=K%C3%A9vin%20GRASSY%20France",
+      "northDataUrl": "https://www.northdata.fr/PRO%20G%20PARE%20-%20BRISE%20BY%20SM%2C%20Avensan/Siren%20133865998",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:36.245Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Services B2B",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 15,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_NAQ",
+        "regionLabel": "Nouvelle-Aquitaine",
+        "subCode": "33",
+        "subLabel": "Dépt 33"
+      }
+    },
+    {
+      "id": "FR-133780874",
+      "country": "FR",
+      "countryName": "France",
+      "name": "Cappelleri Carrelage Rénovation Toulouse",
+      "registrationNumber": "133780874",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 100,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "tous travaux de restauration, de réhabilitation et de rénovation sur des bâtiments et constructions existants, comprenant les travaux de maçonnerie générale, y compris la réalisation de dalles et dallages en béton, de charpente, de couverture et de zinguerie sur constructions déjà bâties ; tous travaux de pose de carrelage, de faïence, de mosaïque et de revêtements de sols et murs, en intérieur, en extérieur et sur piscines ; la réalisation de chapes de toutes natures (traditionnelles, liquides, allégées, isolantes), le coulage de ragréages autolissants et fibrés, ainsi que les mises à niveau des sols, en préparation des revêtements de sols ; la fourniture et la pose d'isolants thermiques et acoustiques sous chape et sous carrelage ; la réalisation de douches à l'italienne, comprenant la forme de pente en chape maigre, la pose du siphon, l'étanchéité sous carrelage et la pose du carrelage, sans intervention sur les réseaux d'alimentation et d'évacuation d'eau ; le nettoyage, le démoussage et le traitement des toitures et façades ; les travaux de démolition, de dépose et de curage nécessaires à la réalisation des travaux ci-dessus, ainsi que l'évacuation des gravats ; l'achat, la vente, la fourniture et la location de tous matériaux, matériels et outillages liés à ces activités.",
+      "address": "29 Rue de l'Eglise",
+      "city": "Saint-Sauvy",
+      "postalCode": "32270",
+      "dirigeants": [
+        {
+          "name": "Enzo CAPPELLERI",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:36.013Z",
+      "incorporationYear": "2026",
+      "activityCategory": "BTP & Construction",
+      "website": null,
+      "websiteStatus": "Non déposé",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=Cappelleri%20Carrelage%20R%C3%A9novation%20Toulouse%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Enzo%20CAPPELLERI%20France",
+      "northDataUrl": "https://www.northdata.fr/Cappelleri%20Carrelage%20R%C3%A9novation%20Toulouse%2C%20Saint-Sauvy/Siren%20133780874",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:36.014Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "BTP & Construction",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 15,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_OCC",
+        "regionLabel": "Occitanie",
+        "subCode": "32",
+        "subLabel": "Dépt 32"
+      }
+    },
+    {
+      "id": "FR-134014513",
+      "country": "FR",
+      "countryName": "France",
+      "name": "SMBN Groupe",
+      "registrationNumber": "134014513",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 3000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "la prise de participation dans toute société, groupement ou entreprise industrielle, commerciale, financière ou immobilière, tant français qu'étranger ; l'achat, la vente, la souscription, la propriété, la gestion, l'administration de toutes parts et valeurs mobilières de sociétés cotées ou non cotées en bourse ; la gestion administrative, juridique, comptable, financière, informatique, technique des sociétés du groupe et, d'une façon générale, toutes prestations de services au profit de ses filiales ; la réalisation d'études de marché, de prospection, de promotion, de recherches d'entreprises à acquérir ; l'acquisition, la propriété, la gestion, l'administration, la mise en valeur, la construction, la rénovation, l'aménagement, la location, la vente et l'échange de tous biens et droits immobiliers, bâtis ou non bâtis, notamment de terrains et d'immeubles, en france ou à l'étranger, directement ou indirectement, y compris par l'intermédiaire de sociétés civiles immobilières ou de toute autre société elle peut réaliser toutes les opérations qui sont compatibles avec cet objet, s'y rapportant et contribuant à sa réalisation",
+      "address": "19 Rue du Moulin",
+      "city": "Fains",
+      "postalCode": "27120",
+      "dirigeants": [
+        {
+          "name": "Samir ATIL",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:35.948Z",
+      "incorporationYear": "2026",
+      "activityCategory": "BTP & Construction",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=SMBN%20Groupe%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Samir%20ATIL%20France",
+      "northDataUrl": "https://www.northdata.fr/SMBN%20Groupe%2C%20Fains/Siren%20134014513",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:36.012Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "BTP & Construction",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 22,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_OUEST",
+        "regionLabel": "Grand Ouest & Centre",
+        "subCode": "27",
+        "subLabel": "Dépt 27"
+      }
+    },
+    {
+      "id": "FR-133454199",
+      "country": "FR",
+      "countryName": "France",
+      "name": "SARL FERRAYÉ",
+      "registrationNumber": "133454199",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SARL / EURL",
+      "shareCapital": 3600,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "location meublée de chambres à usage d'habitation, de courte, moyenne et longue durée, sans prestations para-hôtelières",
+      "address": "151 Chemin des Canalettes",
+      "city": "La Salvetat-Peyralès",
+      "postalCode": "12440",
+      "dirigeants": [
+        {
+          "name": "Elio FERRAYÉ",
+          "role": "Gérant",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:34.056Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Services B2B",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=FERRAY%C3%89%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Elio%20FERRAY%C3%89%20France",
+      "northDataUrl": "https://www.northdata.fr/SARL%20FERRAY%C3%89%2C%20La%20Salvetat-Peyral%C3%A8s/Siren%20133454199",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:35.943Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Services B2B",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 15,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_OCC",
+        "regionLabel": "Occitanie",
+        "subCode": "12",
+        "subLabel": "Dépt 12"
+      }
+    },
+    {
+      "id": "FR-380905976",
+      "country": "FR",
+      "countryName": "France",
+      "name": "ELEVAGE CAZALS",
+      "registrationNumber": "380905976",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SARL / EURL",
+      "shareCapital": 173147,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "Conseil, commerce et services aux entreprises",
+      "address": "Moncan",
+      "city": "Auriac-Lagast",
+      "postalCode": "12120",
+      "dirigeants": [
+        {
+          "name": "Marc-Antoine CAZALS",
+          "role": "Gérant",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:33.993Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Consulting & Conseil",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=ELEVAGE%20CAZALS%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Marc-Antoine%20CAZALS%20France",
+      "northDataUrl": "https://www.northdata.fr/ELEVAGE%20CAZALS%2C%20Auriac-Lagast/Siren%20380905976",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:34.042Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Consulting & Conseil",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "medium",
+        "score": 42,
+        "badge": "🌐 FX Modéré (EUR/USD)",
+        "shortBadge": "🌐 FX Modéré",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Conseil B2B & Holding : honoraires internationaux et gestion de trésorerie multi-devises",
+          "Capital social élevé (173 147 €) indiquant un fort volume de trésorerie"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_OCC",
+        "regionLabel": "Occitanie",
+        "subCode": "12",
+        "subLabel": "Dépt 12"
+      }
+    },
+    {
+      "id": "FR-133878066",
+      "country": "FR",
+      "countryName": "France",
+      "name": "PACTE",
+      "registrationNumber": "133878066",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 10000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "toutes opérations de courtage, négociations, référencement de fournisseurs, de marchandises et de tous produits ou matériels alimentaires ou autres ; toutes prestations de service à caractère commercial, administratif, financier ou publicitaire ; la participation de la société, par tous moyens, directement ou indirectement, dans toutes opérations pouvant se rattacher à son objet par voie de création de sociétés nouvelles, d'apport, de souscription ou d'achat de titres ou de droits sociaux, de fusion ou autrement, de création, d'acquisition, de location, de prise en location-gérance de tous fonds de commerce ou établissements ; et, plus généralement, toutes opérations mobilières, immobilières, financières, commerciales ou industrielles se rattachant, directement ou indirectement, en totalité ou en partie, à l'objet ci-dessus ou à tous objets similaires ou annexes",
+      "address": "85 Chemin de la Blache",
+      "city": "Ruoms",
+      "postalCode": "07120",
+      "dirigeants": [
+        {
+          "name": "Philippe DOIRE",
+          "role": "Directeur Général (via holding ALISSAS DISTRIBUTION)",
+          "birthYear": "1968",
+          "isPrimary": true
+        },
+        {
+          "name": "Sylvie RIFFARD",
+          "role": "Membre du directoire (via holding ALISSAS DISTRIBUTION)",
+          "birthYear": "1969",
+          "isPrimary": false
+        },
+        {
+          "name": "Clement BONNAFFOUX",
+          "role": "Directeur Général (via holding ETABLISSEMENTS GIBERT)",
+          "birthYear": "1986",
+          "isPrimary": false
+        },
+        {
+          "name": "Robin GIBERT",
+          "role": "Directeur Général (via holding ETABLISSEMENTS GIBERT)",
+          "birthYear": "1987",
+          "isPrimary": false
+        },
+        {
+          "name": "Lionel BAUDOIN",
+          "role": "Directeur Général (via holding SAINT JEAN DISTRIBUTION)",
+          "birthYear": "1974",
+          "isPrimary": false
+        },
+        {
+          "name": "Amanda BONNEMORT",
+          "role": "Directeur Général (via holding ARDIS)",
+          "birthYear": "1986",
+          "isPrimary": false
+        },
+        {
+          "name": "Corentin BONNEMORT",
+          "role": "Président de SAS (via holding ARDIS)",
+          "birthYear": "1994",
+          "isPrimary": false
+        }
+      ],
+      "corporateLinks": [
+        {
+          "name": "ETABLISSEMENTS GIBERT",
+          "legalForm": "Holding / Personne Morale",
+          "shareCapital": 50000,
+          "activity": "Société mère / Mandataire (Président)",
+          "roleHeld": "Président (Personne Morale)",
+          "city": "France"
+        },
+        {
+          "name": "ARDIS",
+          "legalForm": "Holding / Personne Morale",
+          "shareCapital": 50000,
+          "activity": "Société mère / Mandataire (Directeur général)",
+          "roleHeld": "Directeur général (Personne Morale)",
+          "city": "France"
+        },
+        {
+          "name": "SAINT JEAN DISTRIBUTION",
+          "legalForm": "Holding / Personne Morale",
+          "shareCapital": 50000,
+          "activity": "Société mère / Mandataire (Directeur général)",
+          "roleHeld": "Directeur général (Personne Morale)",
+          "city": "France"
+        }
+      ],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:32.570Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Services B2B",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "Sylvie RIFFARD",
+        "role": "Membre du directoire (via holding ALISSAS DISTRIBUTION)",
+        "isEstimated": false,
+        "linkedinSearchUrl": "https://www.linkedin.com/search/results/people/?keywords=Sylvie%20RIFFARD%20PACTE"
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=PACTE%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Philippe%20DOIRE%20France",
+      "northDataUrl": "https://www.northdata.fr/PACTE%2C%20Ruoms/Siren%20133878066",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:33.992Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Services B2B",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 32,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_ARA",
+        "regionLabel": "Auvergne-Rhône-Alpes",
+        "subCode": "07",
+        "subLabel": "Dépt 07"
+      }
+    },
+    {
+      "id": "FR-133923656",
+      "country": "FR",
+      "countryName": "France",
+      "name": "DREAM AND DRIVE",
+      "registrationNumber": "133923656",
+      "incorporationDate": "2026-12-13",
+      "legalForm": "SAS / SASU",
+      "shareCapital": 10000,
+      "revenue": null,
+      "revenueYear": null,
+      "activity": "Conseil, commerce et services aux entreprises",
+      "address": "1732 Chemin de Vienne",
+      "city": "Blausasc",
+      "postalCode": "06440",
+      "dirigeants": [
+        {
+          "name": "Michael MULCEU",
+          "role": "Président",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "BODACC A & RNE (INPI)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2026-12-13T18:53:27.297Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Consulting & Conseil",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=DREAM%20AND%20DRIVE%20France",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Michael%20MULCEU%20France",
+      "northDataUrl": "https://www.northdata.fr/DREAM%20AND%20DRIVE%2C%20Blausasc/Siren%20133923656",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2026-12-13T18:53:30.105Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Consulting & Conseil",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "low",
+        "score": 37,
+        "badge": "🏠 Flux Domestiques",
+        "shortBadge": "🏠 Domestique",
+        "currencies": [
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Activité principalement locale (flux EUR / CHF)"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "FR_PACA",
+        "regionLabel": "PACA & Côte d'Azur",
+        "subCode": "06",
+        "subLabel": "Dépt 06"
+      }
+    },
+    {
       "id": "CH-CHE145262672",
       "country": "CH",
       "countryName": "Suisse",
@@ -30,7 +2669,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:55.241Z",
+      "createdAt": "2026-12-13T18:54:43.324Z",
       "incorporationYear": "2026",
       "activityCategory": "Immobilier (Propre Compte)",
       "website": null,
@@ -86,7 +2725,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-12T19:21:56.298Z",
+      "enrichedAt": "2026-12-13T18:54:44.564Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -117,7 +2756,7 @@
         "subCode": "ZH",
         "subLabel": "Canton ZH"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE243885319",
@@ -156,7 +2795,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:55.000Z",
+      "createdAt": "2026-12-13T18:54:43.112Z",
       "incorporationYear": "2026",
       "activityCategory": "Holding & Participations",
       "website": null,
@@ -212,7 +2851,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-12T19:21:55.121Z",
+      "enrichedAt": "2026-12-13T18:54:43.165Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -244,7 +2883,7 @@
         "subCode": "ZH",
         "subLabel": "Canton ZH"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE476122258",
@@ -283,7 +2922,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:47.219Z",
+      "createdAt": "2026-12-13T18:54:33.804Z",
       "incorporationYear": "2026",
       "activityCategory": "Transport & Logistique",
       "website": null,
@@ -339,7 +2978,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-12T19:21:54.217Z",
+      "enrichedAt": "2026-12-13T18:54:42.258Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -371,7 +3010,7 @@
         "subCode": "ZH",
         "subLabel": "Canton ZH"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE194977405",
@@ -417,7 +3056,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:45.756Z",
+      "createdAt": "2026-12-13T18:54:27.396Z",
       "incorporationYear": "2026",
       "activityCategory": "Import / Export",
       "website": null,
@@ -473,7 +3112,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-12T19:21:47.092Z",
+      "enrichedAt": "2026-12-13T18:54:32.967Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -507,7 +3146,7 @@
         "subCode": "ZH",
         "subLabel": "Canton ZH"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE448770825",
@@ -548,7 +3187,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:45.514Z",
+      "createdAt": "2026-12-13T18:54:27.163Z",
       "incorporationYear": "2026",
       "activityCategory": "Immobilier (Propre Compte)",
       "website": null,
@@ -604,7 +3243,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-12T19:21:45.627Z",
+      "enrichedAt": "2026-12-13T18:54:27.238Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -635,7 +3274,7 @@
         "subCode": "ZH",
         "subLabel": "Canton ZH"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE242606238",
@@ -667,7 +3306,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:44.468Z",
+      "createdAt": "2026-12-13T18:54:26.417Z",
       "incorporationYear": "2026",
       "activityCategory": "Immobilier (Propre Compte)",
       "website": null,
@@ -723,7 +3362,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-12T19:21:45.386Z",
+      "enrichedAt": "2026-12-13T18:54:27.004Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -756,7 +3395,7 @@
         "subCode": "SO",
         "subLabel": "Canton SO"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE385951425",
@@ -788,7 +3427,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:43.690Z",
+      "createdAt": "2026-12-13T18:54:25.807Z",
       "incorporationYear": "2026",
       "activityCategory": "Immobilier (Propre Compte)",
       "website": "https://suvera.ch",
@@ -857,7 +3496,7 @@
         ]
       },
       "confidenceScore": 100,
-      "enrichedAt": "2026-12-12T19:21:44.341Z",
+      "enrichedAt": "2026-12-13T18:54:26.258Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -887,7 +3526,7 @@
         "subCode": "BE",
         "subLabel": "Canton BE"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE218598621",
@@ -919,7 +3558,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:37.221Z",
+      "createdAt": "2026-12-13T18:54:19.629Z",
       "incorporationYear": "2026",
       "activityCategory": "Restauration & Hôtellerie",
       "website": null,
@@ -975,7 +3614,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-12T19:21:42.867Z",
+      "enrichedAt": "2026-12-13T18:54:24.976Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1008,7 +3647,7 @@
         "subCode": "ZH",
         "subLabel": "Canton ZH"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE386435758",
@@ -1056,28 +3695,15 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:33.387Z",
+      "createdAt": "2026-12-13T18:54:15.531Z",
       "incorporationYear": "2026",
       "activityCategory": "Immobilier (Propre Compte)",
       "website": "https://markus-biland.ch",
       "websiteStatus": "Certifié SSL & Contenu Vérifié",
       "domain": "markus-biland.ch",
-      "emails": [
-        {
-          "email": "marius.biland@markus-biland.ch",
-          "type": "Nominatif Dirigeant (MX vérifié)",
-          "confidence": 90,
-          "recommended": true
-        },
-        {
-          "email": "contact@markus-biland.ch",
-          "type": "Standard Direction (MX vérifié)",
-          "confidence": 80,
-          "recommended": false
-        }
-      ],
-      "bestEmail": "marius.biland@markus-biland.ch",
-      "emailSource": "Serveur Mail MX Actif (markus-biland.ch)",
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
       "phone": null,
       "phoneSource": "Non renseigné au registre ou sur le site",
       "cfo": {
@@ -1092,7 +3718,7 @@
       "isCrossBorder": false,
       "hasDigitalPresence": true,
       "safety": {
-        "score": 100,
+        "score": 85,
         "level": "high",
         "label": "Élevée (Prêt à prospecter)",
         "color": "emerald",
@@ -1113,9 +3739,9 @@
             "ok": true
           },
           {
-            "label": "Serveur de messagerie MX opérationnel",
-            "pts": 15,
-            "ok": true
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
           },
           {
             "label": "Empreinte LinkedIn dirigeant vérifiable",
@@ -1124,8 +3750,8 @@
           }
         ]
       },
-      "confidenceScore": 100,
-      "enrichedAt": "2026-12-12T19:21:37.099Z",
+      "confidenceScore": 85,
+      "enrichedAt": "2026-12-13T18:54:19.472Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1159,7 +3785,7 @@
         "subCode": "AG",
         "subLabel": "Canton AG"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE143359326",
@@ -1198,7 +3824,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:24.257Z",
+      "createdAt": "2026-12-13T18:54:06.827Z",
       "incorporationYear": "2026",
       "activityCategory": "Tech & Logiciel",
       "website": null,
@@ -1254,7 +3880,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-12T19:21:32.660Z",
+      "enrichedAt": "2026-12-13T18:54:14.699Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1286,7 +3912,7 @@
         "subCode": "ZH",
         "subLabel": "Canton ZH"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE349006873",
@@ -1341,7 +3967,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:23.942Z",
+      "createdAt": "2026-12-13T18:54:06.516Z",
       "incorporationYear": "2026",
       "activityCategory": "Immobilier (Propre Compte)",
       "website": null,
@@ -1397,7 +4023,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-12T19:21:24.130Z",
+      "enrichedAt": "2026-12-13T18:54:06.669Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1431,7 +4057,7 @@
         "subCode": "ZH",
         "subLabel": "Canton ZH"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE329371772",
@@ -1479,7 +4105,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:22.848Z",
+      "createdAt": "2026-12-13T18:54:06.270Z",
       "incorporationYear": "2026",
       "activityCategory": "Holding & Participations",
       "website": null,
@@ -1535,7 +4161,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-12T19:21:23.813Z",
+      "enrichedAt": "2026-12-13T18:54:06.356Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -1567,7 +4193,7 @@
         "subCode": "ZH",
         "subLabel": "Canton ZH"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE157447089",
@@ -1608,7 +4234,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:20.407Z",
+      "createdAt": "2026-12-13T18:54:03.332Z",
       "incorporationYear": "2026",
       "activityCategory": "Santé & Médical",
       "website": "https://kinesiologie-ost.ch",
@@ -1677,7 +4303,7 @@
         ]
       },
       "confidenceScore": 100,
-      "enrichedAt": "2026-12-12T19:21:22.338Z",
+      "enrichedAt": "2026-12-13T18:54:05.634Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1708,7 +4334,7 @@
         "subCode": "SG",
         "subLabel": "Canton SG"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE212288866",
@@ -1747,7 +4373,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:18.773Z",
+      "createdAt": "2026-12-13T18:54:02.178Z",
       "incorporationYear": "2026",
       "activityCategory": "Import / Export",
       "website": "https://sembotec.ch",
@@ -1816,7 +4442,7 @@
         ]
       },
       "confidenceScore": 100,
-      "enrichedAt": "2026-12-12T19:21:20.278Z",
+      "enrichedAt": "2026-12-13T18:54:03.174Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1849,7 +4475,7 @@
         "subCode": "SG",
         "subLabel": "Canton SG"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE452162072",
@@ -1881,7 +4507,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:18.528Z",
+      "createdAt": "2026-12-13T18:54:01.867Z",
       "incorporationYear": "2026",
       "activityCategory": "Consulting & Conseil",
       "website": null,
@@ -1937,7 +4563,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-12T19:21:18.646Z",
+      "enrichedAt": "2026-12-13T18:54:02.020Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1970,7 +4596,7 @@
         "subCode": "AG",
         "subLabel": "Canton AG"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE455538156",
@@ -2002,7 +4628,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:16.809Z",
+      "createdAt": "2026-12-13T18:53:59.996Z",
       "incorporationYear": "2026",
       "activityCategory": "BTP & Construction",
       "website": null,
@@ -2058,7 +4684,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-12T19:21:18.016Z",
+      "enrichedAt": "2026-12-13T18:54:01.231Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -2092,7 +4718,7 @@
         "subCode": "ZH",
         "subLabel": "Canton ZH"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE425218103",
@@ -2124,7 +4750,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:12.236Z",
+      "createdAt": "2026-12-13T18:53:53.437Z",
       "incorporationYear": "2026",
       "activityCategory": "Immobilier (Propre Compte)",
       "website": "https://tobleratelier.com",
@@ -2193,7 +4819,7 @@
         ]
       },
       "confidenceScore": 100,
-      "enrichedAt": "2026-12-12T19:21:16.171Z",
+      "enrichedAt": "2026-12-13T18:53:56.983Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -2227,7 +4853,7 @@
         "subCode": "ZH",
         "subLabel": "Canton ZH"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE314121433",
@@ -2259,7 +4885,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:10.629Z",
+      "createdAt": "2026-12-13T18:53:51.928Z",
       "incorporationYear": "2026",
       "activityCategory": "Industrie & Ingénierie",
       "website": null,
@@ -2315,7 +4941,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-12T19:21:12.109Z",
+      "enrichedAt": "2026-12-13T18:53:53.279Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -2346,7 +4972,7 @@
         "subCode": "NE",
         "subLabel": "Canton NE"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE194943033",
@@ -2378,7 +5004,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:10.383Z",
+      "createdAt": "2026-12-13T18:53:51.714Z",
       "incorporationYear": "2026",
       "activityCategory": "Industrie & Ingénierie",
       "website": null,
@@ -2434,7 +5060,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-12T19:21:10.501Z",
+      "enrichedAt": "2026-12-13T18:53:51.770Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -2467,7 +5093,7 @@
         "subCode": "TG",
         "subLabel": "Canton TG"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "CH-CHE271279093",
@@ -2499,7 +5125,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-12T19:21:10.131Z",
+      "createdAt": "2026-12-13T18:53:51.492Z",
       "incorporationYear": "2026",
       "activityCategory": "BTP & Construction",
       "website": null,
@@ -2555,7 +5181,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-12T19:21:10.254Z",
+      "enrichedAt": "2026-12-13T18:53:51.555Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -2586,7 +5212,7 @@
         "subCode": "ZH",
         "subLabel": "Canton ZH"
       },
-      "updatedAt": "2026-12-12T19:21:56.555Z"
+      "updatedAt": "2026-12-13T18:54:44.881Z"
     },
     {
       "id": "FR-133667485",
@@ -994622,6 +997248,17 @@
   ],
   "syncLogs": [
     {
+      "date": "2026-12-13T18:54:45.396Z",
+      "status": "success",
+      "recordsFetched": 42,
+      "recordsAdded": 22,
+      "recordsUpdated": 20,
+      "totalDatabase": 15746,
+      "durationSeconds": 78.9,
+      "errors": null,
+      "country": "ALL"
+    },
+    {
       "date": "2026-12-12T19:21:57.086Z",
       "status": "success",
       "recordsFetched": 43,
@@ -994821,13 +997458,13 @@
     }
   ],
   "lastSync": {
-    "date": "2026-12-12T19:21:57.086Z",
+    "date": "2026-12-13T18:54:45.396Z",
     "status": "success",
-    "recordsFetched": 43,
-    "recordsAdded": 0,
-    "recordsUpdated": 43,
-    "totalDatabase": 15724,
-    "durationSeconds": 61.5,
+    "recordsFetched": 42,
+    "recordsAdded": 22,
+    "recordsUpdated": 20,
+    "totalDatabase": 15746,
+    "durationSeconds": 78.9,
     "errors": null,
     "country": "ALL"
   },
