@@ -46,7 +46,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:24:12.321Z",
+      "createdAt": "2026-12-19T09:54:46.218Z",
       "incorporationYear": "2026",
       "activityCategory": "Tech & Logiciel",
       "website": "https://veriloq.ch",
@@ -115,7 +115,7 @@
         ]
       },
       "confidenceScore": 100,
-      "enrichedAt": "2026-12-18T10:24:13.759Z",
+      "enrichedAt": "2026-12-19T09:54:47.715Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -145,7 +145,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "LU",
         "subLabel": "Canton LU"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE493730252",
@@ -184,7 +185,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:24:12.021Z",
+      "createdAt": "2026-12-19T09:54:46.004Z",
       "incorporationYear": "2026",
       "activityCategory": "Santé & Médical",
       "website": null,
@@ -240,7 +241,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:24:12.211Z",
+      "enrichedAt": "2026-12-19T09:54:46.112Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -270,7 +271,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "LU",
         "subLabel": "Canton LU"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE310449573",
@@ -302,7 +304,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:24:10.335Z",
+      "createdAt": "2026-12-19T09:54:44.245Z",
       "incorporationYear": "2026",
       "activityCategory": "Immobilier (Propre Compte)",
       "website": null,
@@ -358,7 +360,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:24:11.909Z",
+      "enrichedAt": "2026-12-19T09:54:45.897Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -389,7 +391,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "ZG",
         "subLabel": "Canton ZG"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE228666098",
@@ -421,7 +424,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:24:09.313Z",
+      "createdAt": "2026-12-19T09:54:42.897Z",
       "incorporationYear": "2026",
       "activityCategory": "Consulting & Conseil",
       "website": "https://propc.ch",
@@ -490,7 +493,7 @@
         ]
       },
       "confidenceScore": 100,
-      "enrichedAt": "2026-12-18T10:24:10.222Z",
+      "enrichedAt": "2026-12-19T09:54:44.139Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -522,7 +525,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "LU",
         "subLabel": "Canton LU"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE178263879",
@@ -561,7 +565,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:24:08.898Z",
+      "createdAt": "2026-12-19T09:54:42.573Z",
       "incorporationYear": "2026",
       "activityCategory": "Consulting & Conseil",
       "website": null,
@@ -617,7 +621,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:24:09.090Z",
+      "enrichedAt": "2026-12-19T09:54:42.683Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -648,7 +652,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "ZH",
         "subLabel": "Canton ZH"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE473245522",
@@ -696,7 +701,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:24:07.623Z",
+      "createdAt": "2026-12-19T09:54:41.125Z",
       "incorporationYear": "2026",
       "activityCategory": "BTP & Construction",
       "website": "https://piscineoceane.ch",
@@ -765,7 +770,7 @@
         ]
       },
       "confidenceScore": 100,
-      "enrichedAt": "2026-12-18T10:24:08.786Z",
+      "enrichedAt": "2026-12-19T09:54:42.467Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -795,7 +800,8 @@
         "regionLabel": "Suisse Romande (FR)",
         "subCode": "VD",
         "subLabel": "Canton VD"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE484008015",
@@ -841,7 +847,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:24:04.603Z",
+      "createdAt": "2026-12-19T09:54:37.475Z",
       "incorporationYear": "2026",
       "activityCategory": "Santé & Médical",
       "website": null,
@@ -897,7 +903,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:24:07.513Z",
+      "enrichedAt": "2026-12-19T09:54:41.018Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -927,7 +933,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "SG",
         "subLabel": "Canton SG"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE135947136",
@@ -968,7 +975,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:24:03.144Z",
+      "createdAt": "2026-12-19T09:54:36.066Z",
       "incorporationYear": "2026",
       "activityCategory": "Import / Export",
       "website": null,
@@ -1024,7 +1031,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:24:04.378Z",
+      "enrichedAt": "2026-12-19T09:54:37.263Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1057,7 +1064,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "ZG",
         "subLabel": "Canton ZG"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE172822220",
@@ -1089,7 +1097,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:24:02.628Z",
+      "createdAt": "2026-12-19T09:54:35.451Z",
       "incorporationYear": "2026",
       "activityCategory": "BTP & Construction",
       "website": null,
@@ -1145,7 +1153,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:24:03.032Z",
+      "enrichedAt": "2026-12-19T09:54:35.957Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1175,7 +1183,8 @@
         "regionLabel": "Suisse Romande (FR)",
         "subCode": "VD",
         "subLabel": "Canton VD"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE342997100",
@@ -1207,7 +1216,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:24:00.902Z",
+      "createdAt": "2026-12-19T09:54:33.673Z",
       "incorporationYear": "2026",
       "activityCategory": "Marketing & Com",
       "website": null,
@@ -1263,7 +1272,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:24:02.518Z",
+      "enrichedAt": "2026-12-19T09:54:35.343Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1296,7 +1305,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "ZH",
         "subLabel": "Canton ZH"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE187144877",
@@ -1328,7 +1338,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:24:00.600Z",
+      "createdAt": "2026-12-19T09:54:33.451Z",
       "incorporationYear": "2026",
       "activityCategory": "Consulting & Conseil",
       "website": null,
@@ -1384,7 +1394,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:24:00.791Z",
+      "enrichedAt": "2026-12-19T09:54:33.567Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1415,7 +1425,8 @@
         "regionLabel": "Suisse Romande (FR)",
         "subCode": "VD",
         "subLabel": "Canton VD"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE337035477",
@@ -1463,7 +1474,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:24:00.289Z",
+      "createdAt": "2026-12-19T09:54:32.633Z",
       "incorporationYear": "2026",
       "activityCategory": "Import / Export",
       "website": null,
@@ -1519,7 +1530,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:24:00.487Z",
+      "enrichedAt": "2026-12-19T09:54:33.345Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1552,7 +1563,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "ZH",
         "subLabel": "Canton ZH"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE467837559",
@@ -1593,7 +1605,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:59.588Z",
+      "createdAt": "2026-12-19T09:54:31.887Z",
       "incorporationYear": "2026",
       "activityCategory": "Transport & Logistique",
       "website": null,
@@ -1649,7 +1661,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:59.619Z",
+      "enrichedAt": "2026-12-19T09:54:31.997Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1681,7 +1693,8 @@
         "regionLabel": "Suisse Romande (FR)",
         "subCode": "GE",
         "subLabel": "Canton GE"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE293612657",
@@ -1713,7 +1726,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:59.056Z",
+      "createdAt": "2026-12-19T09:54:31.462Z",
       "incorporationYear": "2026",
       "activityCategory": "Holding & Participations",
       "website": null,
@@ -1769,7 +1782,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:59.255Z",
+      "enrichedAt": "2026-12-19T09:54:31.571Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -1799,7 +1812,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "SG",
         "subLabel": "Canton SG"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE263526102",
@@ -1838,7 +1852,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:58.708Z",
+      "createdAt": "2026-12-19T09:54:31.034Z",
       "incorporationYear": "2026",
       "activityCategory": "Holding & Participations",
       "website": null,
@@ -1894,7 +1908,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:58.821Z",
+      "enrichedAt": "2026-12-19T09:54:31.241Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -1925,7 +1939,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "GR",
         "subLabel": "Canton GR"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE303663718",
@@ -1957,7 +1972,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:56.823Z",
+      "createdAt": "2026-12-19T09:54:29.078Z",
       "incorporationYear": "2026",
       "activityCategory": "Tech & Logiciel",
       "website": null,
@@ -2013,7 +2028,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:58.589Z",
+      "enrichedAt": "2026-12-19T09:54:30.928Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -2043,7 +2058,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "SG",
         "subLabel": "Canton SG"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE223343334",
@@ -2075,17 +2091,30 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:55.332Z",
+      "createdAt": "2026-12-19T09:54:25.923Z",
       "incorporationYear": "2026",
       "activityCategory": "Consulting & Conseil",
-      "website": null,
-      "websiteStatus": "Pas de site web officiel détecté",
-      "domain": null,
-      "emails": [],
-      "bestEmail": null,
-      "emailSource": "Non communiqué aux registres publics",
-      "phone": null,
-      "phoneSource": "Non renseigné au registre ou sur le site",
+      "website": "https://fruits-noreaz.ch",
+      "websiteStatus": "Certifié SSL & Contenu Vérifié",
+      "domain": "fruits-noreaz.ch",
+      "emails": [
+        {
+          "email": "rossel.jeandenis@fruits-noreaz.ch",
+          "type": "Nominatif Dirigeant (MX vérifié)",
+          "confidence": 90,
+          "recommended": true
+        },
+        {
+          "email": "contact@fruits-noreaz.ch",
+          "type": "Standard Direction (MX vérifié)",
+          "confidence": 80,
+          "recommended": false
+        }
+      ],
+      "bestEmail": "rossel.jeandenis@fruits-noreaz.ch",
+      "emailSource": "Serveur Mail MX Actif (fruits-noreaz.ch)",
+      "phone": "+41 38 461 53 85",
+      "phoneSource": "Site internet officiel (fruits-noreaz.ch)",
       "cfo": {
         "name": "X",
         "role": "Non renseigné",
@@ -2098,10 +2127,10 @@
       "isCrossBorder": false,
       "hasDigitalPresence": true,
       "safety": {
-        "score": 60,
-        "level": "medium",
-        "label": "Moyenne (Dirigeant certifié)",
-        "color": "amber",
+        "score": 100,
+        "level": "high",
+        "label": "Élevée (Prêt à prospecter)",
+        "color": "emerald",
         "breakdown": [
           {
             "label": "Immatriculation officielle RCS / FOSC",
@@ -2114,14 +2143,14 @@
             "ok": true
           },
           {
-            "label": "Aucun site web actif détecté",
-            "pts": 0,
-            "ok": false
+            "label": "Site web officiel actif & anti-homonyme vérifié",
+            "pts": 25,
+            "ok": true
           },
           {
-            "label": "Serveur mail non vérifié",
-            "pts": 0,
-            "ok": false
+            "label": "Serveur de messagerie MX opérationnel",
+            "pts": 15,
+            "ok": true
           },
           {
             "label": "Empreinte LinkedIn dirigeant vérifiable",
@@ -2130,8 +2159,8 @@
           }
         ]
       },
-      "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:56.377Z",
+      "confidenceScore": 100,
+      "enrichedAt": "2026-12-19T09:54:28.651Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -2162,7 +2191,8 @@
         "regionLabel": "Suisse Romande (FR)",
         "subCode": "VD",
         "subLabel": "Canton VD"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE358241746",
@@ -2194,7 +2224,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:53.089Z",
+      "createdAt": "2026-12-19T09:54:24.555Z",
       "incorporationYear": "2026",
       "activityCategory": "BTP & Construction",
       "website": "https://www.roca.com",
@@ -2263,7 +2293,7 @@
         ]
       },
       "confidenceScore": 100,
-      "enrichedAt": "2026-12-18T10:23:55.221Z",
+      "enrichedAt": "2026-12-19T09:54:25.817Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -2294,7 +2324,8 @@
         "regionLabel": "Suisse Romande (FR)",
         "subCode": "VS",
         "subLabel": "Canton VS"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE486879297",
@@ -2326,7 +2357,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:51.417Z",
+      "createdAt": "2026-12-19T09:54:23.492Z",
       "incorporationYear": "2026",
       "activityCategory": "Holding & Participations",
       "website": "https://pittetlegal.ch",
@@ -2395,7 +2426,7 @@
         ]
       },
       "confidenceScore": 100,
-      "enrichedAt": "2026-12-18T10:23:52.977Z",
+      "enrichedAt": "2026-12-19T09:54:24.448Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -2426,7 +2457,8 @@
         "regionLabel": "Suisse Romande (FR)",
         "subCode": "VD",
         "subLabel": "Canton VD"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE442261554",
@@ -2465,7 +2497,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:50.948Z",
+      "createdAt": "2026-12-19T09:54:23.109Z",
       "incorporationYear": "2026",
       "activityCategory": "BTP & Construction",
       "website": null,
@@ -2521,7 +2553,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:51.302Z",
+      "enrichedAt": "2026-12-19T09:54:23.385Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -2551,7 +2583,8 @@
         "regionLabel": "Suisse Romande (FR)",
         "subCode": "VS",
         "subLabel": "Canton VS"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "FR-134172030",
@@ -2587,7 +2620,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:49.621Z",
+      "createdAt": "2026-12-19T09:54:21.870Z",
       "incorporationYear": "2026",
       "activityCategory": "Commerce & E-Commerce",
       "website": null,
@@ -2643,7 +2676,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:50.042Z",
+      "enrichedAt": "2026-12-19T09:54:22.336Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -2672,7 +2705,8 @@
         "regionLabel": "Grand Ouest & Centre",
         "subCode": "97",
         "subLabel": "Dépt 97"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "FR-134295369",
@@ -2703,7 +2737,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:49.593Z",
+      "createdAt": "2026-12-19T09:54:21.748Z",
       "incorporationYear": "2026",
       "activityCategory": "Restauration & Hôtellerie",
       "website": null,
@@ -2759,7 +2793,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:49.621Z",
+      "enrichedAt": "2026-12-19T09:54:21.870Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -2789,7 +2823,8 @@
         "regionLabel": "Grand Ouest & Centre",
         "subCode": "97",
         "subLabel": "Dépt 97"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "FR-134193747",
@@ -2820,7 +2855,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:44.265Z",
+      "createdAt": "2026-12-19T09:54:16.383Z",
       "incorporationYear": "2026",
       "activityCategory": "Services B2B",
       "website": null,
@@ -2876,7 +2911,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:49.592Z",
+      "enrichedAt": "2026-12-19T09:54:21.748Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -2906,7 +2941,8 @@
         "regionLabel": "Grand Ouest & Centre",
         "subCode": "97",
         "subLabel": "Dépt 97"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "FR-133399931",
@@ -2937,7 +2973,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:35.433Z",
+      "createdAt": "2026-12-19T09:54:08.545Z",
       "incorporationYear": "2026",
       "activityCategory": "Holding & Participations",
       "website": null,
@@ -2993,7 +3029,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:43.298Z",
+      "enrichedAt": "2026-12-19T09:54:15.682Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -3022,7 +3058,8 @@
         "regionLabel": "Île-de-France (Paris & RP)",
         "subCode": "92",
         "subLabel": "Dépt 92"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "FR-133881722",
@@ -3053,7 +3090,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:33.332Z",
+      "createdAt": "2026-12-19T09:54:06.474Z",
       "incorporationYear": "2026",
       "activityCategory": "Consulting & Conseil",
       "website": null,
@@ -3109,7 +3146,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:35.028Z",
+      "enrichedAt": "2026-12-19T09:54:08.291Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -3137,7 +3174,8 @@
         "regionLabel": "PACA & Côte d'Azur",
         "subCode": "84",
         "subLabel": "Dépt 84"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "FR-134197052",
@@ -3168,7 +3206,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:33.304Z",
+      "createdAt": "2026-12-19T09:54:06.348Z",
       "incorporationYear": "2026",
       "activityCategory": "Tech & Logiciel",
       "website": null,
@@ -3224,7 +3262,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:33.332Z",
+      "enrichedAt": "2026-12-19T09:54:06.474Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -3252,7 +3290,8 @@
         "regionLabel": "Île-de-France (Paris & RP)",
         "subCode": "78",
         "subLabel": "Dépt 78"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "FR-133863514",
@@ -3283,7 +3322,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:31.582Z",
+      "createdAt": "2026-12-19T09:54:05.207Z",
       "incorporationYear": "2026",
       "activityCategory": "BTP & Construction",
       "website": null,
@@ -3339,7 +3378,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:31.611Z",
+      "enrichedAt": "2026-12-19T09:54:05.336Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -3368,7 +3407,8 @@
         "regionLabel": "Île-de-France (Paris & RP)",
         "subCode": "75",
         "subLabel": "Dépt 75"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "FR-133902684",
@@ -3409,7 +3449,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:31.554Z",
+      "createdAt": "2026-12-19T09:54:05.082Z",
       "incorporationYear": "2026",
       "activityCategory": "Holding & Participations",
       "website": null,
@@ -3465,7 +3505,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:31.582Z",
+      "enrichedAt": "2026-12-19T09:54:05.207Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -3494,7 +3534,8 @@
         "regionLabel": "Île-de-France (Paris & RP)",
         "subCode": "75",
         "subLabel": "Dépt 75"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "FR-133951244",
@@ -3525,7 +3566,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:31.257Z",
+      "createdAt": "2026-12-19T09:54:04.701Z",
       "incorporationYear": "2026",
       "activityCategory": "Consulting & Conseil",
       "website": null,
@@ -3581,7 +3622,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:31.295Z",
+      "enrichedAt": "2026-12-19T09:54:04.828Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -3609,7 +3650,8 @@
         "regionLabel": "Île-de-France (Paris & RP)",
         "subCode": "75",
         "subLabel": "Dépt 75"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "FR-133725218",
@@ -3645,7 +3687,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:28.027Z",
+      "createdAt": "2026-12-19T09:54:01.579Z",
       "incorporationYear": "2026",
       "activityCategory": "Immobilier (Propre Compte)",
       "website": null,
@@ -3701,7 +3743,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:29.313Z",
+      "enrichedAt": "2026-12-19T09:54:03.309Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -3729,7 +3771,8 @@
         "regionLabel": "Nord & Grand Est",
         "subCode": "68",
         "subLabel": "Dépt 68"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "FR-134157528",
@@ -3770,7 +3813,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:26.183Z",
+      "createdAt": "2026-12-19T09:53:59.160Z",
       "incorporationYear": "2026",
       "activityCategory": "Services B2B",
       "website": null,
@@ -3826,7 +3869,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:28.027Z",
+      "enrichedAt": "2026-12-19T09:54:01.578Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -3854,7 +3897,8 @@
         "regionLabel": "Auvergne-Rhône-Alpes",
         "subCode": "42",
         "subLabel": "Dépt 42"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "FR-134065283",
@@ -3915,7 +3959,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:25.795Z",
+      "createdAt": "2026-12-19T09:53:58.791Z",
       "incorporationYear": "2026",
       "activityCategory": "Santé & Médical",
       "website": null,
@@ -3971,7 +4015,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:25.819Z",
+      "enrichedAt": "2026-12-19T09:53:58.911Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -3999,7 +4043,8 @@
         "regionLabel": "Grand Ouest & Centre",
         "subCode": "22",
         "subLabel": "Dépt 22"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "FR-134255405",
@@ -4030,7 +4075,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:25.764Z",
+      "createdAt": "2026-12-19T09:53:58.650Z",
       "incorporationYear": "2026",
       "activityCategory": "Holding & Participations",
       "website": null,
@@ -4086,7 +4131,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:25.795Z",
+      "enrichedAt": "2026-12-19T09:53:58.791Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -4114,7 +4159,8 @@
         "regionLabel": "Occitanie",
         "subCode": "34",
         "subLabel": "Dépt 34"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "FR-134257914",
@@ -4145,7 +4191,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:25.740Z",
+      "createdAt": "2026-12-19T09:53:58.525Z",
       "incorporationYear": "2026",
       "activityCategory": "Restauration & Hôtellerie",
       "website": null,
@@ -4201,7 +4247,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:25.764Z",
+      "enrichedAt": "2026-12-19T09:53:58.650Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -4231,7 +4277,8 @@
         "regionLabel": "Occitanie",
         "subCode": "34",
         "subLabel": "Dépt 34"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "FR-133135855",
@@ -4267,7 +4314,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:24.122Z",
+      "createdAt": "2026-12-19T09:53:57.252Z",
       "incorporationYear": "2026",
       "activityCategory": "Services B2B",
       "website": null,
@@ -4323,7 +4370,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:24.247Z",
+      "enrichedAt": "2026-12-19T09:53:57.377Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -4350,7 +4397,8 @@
         "regionLabel": "Grand Ouest & Centre",
         "subCode": "21",
         "subLabel": "Dépt 21"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "FR-134233675",
@@ -4386,7 +4434,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:24.089Z",
+      "createdAt": "2026-12-19T09:53:57.128Z",
       "incorporationYear": "2026",
       "activityCategory": "Services B2B",
       "website": null,
@@ -4442,7 +4490,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:24.121Z",
+      "enrichedAt": "2026-12-19T09:53:57.252Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -4469,7 +4517,8 @@
         "regionLabel": "Nouvelle-Aquitaine",
         "subCode": "16",
         "subLabel": "Dépt 16"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "FR-133985440",
@@ -4505,7 +4554,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-18T10:23:22.092Z",
+      "createdAt": "2026-12-19T09:53:54.675Z",
       "incorporationYear": "2026",
       "activityCategory": "Consulting & Conseil",
       "website": null,
@@ -4561,7 +4610,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-18T10:23:24.084Z",
+      "enrichedAt": "2026-12-19T09:53:57.124Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -4591,7 +4640,8 @@
         "regionLabel": "Auvergne-Rhône-Alpes",
         "subCode": "03",
         "subLabel": "Dépt 03"
-      }
+      },
+      "updatedAt": "2026-12-19T09:54:47.904Z"
     },
     {
       "id": "CH-CHE407226671",
@@ -1017945,6 +1017995,17 @@
   ],
   "syncLogs": [
     {
+      "date": "2026-12-19T09:54:48.361Z",
+      "status": "success",
+      "recordsFetched": 37,
+      "recordsAdded": 0,
+      "recordsUpdated": 37,
+      "totalDatabase": 15912,
+      "durationSeconds": 54.5,
+      "errors": null,
+      "country": "ALL"
+    },
+    {
       "date": "2026-12-18T10:24:14.711Z",
       "status": "success",
       "recordsFetched": 37,
@@ -1018210,13 +1018271,13 @@
     }
   ],
   "lastSync": {
-    "date": "2026-12-18T10:24:14.711Z",
+    "date": "2026-12-19T09:54:48.361Z",
     "status": "success",
     "recordsFetched": 37,
-    "recordsAdded": 37,
-    "recordsUpdated": 0,
+    "recordsAdded": 0,
+    "recordsUpdated": 37,
     "totalDatabase": 15912,
-    "durationSeconds": 54.3,
+    "durationSeconds": 54.5,
     "errors": null,
     "country": "ALL"
   },
