@@ -1,6 +1,371 @@
 {
   "companies": [
     {
+      "id": "CH-CHE393033388",
+      "country": "CH",
+      "countryName": "Suisse",
+      "name": "Dienstleistungen Etter Jörg GmbH",
+      "registrationNumber": "CHE-393.033.388",
+      "incorporationDate": "2026-12-31",
+      "legalForm": "Sàrl / GmbH",
+      "shareCapital": 20000,
+      "activity": "Die Gesellschaft bezweckt die Erbringung von Dienstleistungen und Beratungen im Bereich der alternativen Energien, insbesondere im Bereich der Wärmepumpen, sowie die Ausführung von damit zusammenhängenden Arbeiten aller Art. Sie kann ferner Handel mit Waren aller Art betreiben. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Sicherheiten für Verbindlichkeiten verbundener Gesellschaften abgeben.",
+      "address": "Moosblickweg 9, 3123 Belp",
+      "city": "Belp",
+      "postalCode": "3123",
+      "canton": "BE",
+      "dirigeants": [
+        {
+          "name": "Jörg Etter",
+          "firstName": "Jörg",
+          "lastName": "Etter",
+          "role": "Associé-Gérant (Direction)",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "FOSC / SHAB (Registre du Commerce Suisse)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2027-01-01T12:16:57.864Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Immobilier (Propre Compte)",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=Dienstleistungen%20Etter%20J%C3%B6rg%20Suisse",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=J%C3%B6rg%20Etter%20Suisse",
+      "northDataUrl": "https://www.northdata.fr/Dienstleistungen%20Etter%20J%C3%B6rg%20GmbH%2C%20Belp/CHE-393.033.388",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2027-01-01T12:16:57.971Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Immobilier (Propre Compte)",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 90,
+        "badge": "💱 Fort Potentiel FX (CHF/EUR/USD)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "CHF",
+          "EUR",
+          "USD",
+          "CNY",
+          "GBP"
+        ],
+        "reasons": [
+          "Société suisse (compte principal CHF) avec flux fournisseurs/clients naturels en Zone Euro (EUR)",
+          "Activité d'Import-Export / Négoce international : paiements fournisseurs récurrents en USD, EUR, GBP ou CNY"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "CH_DE",
+        "regionLabel": "Suisse Alémanique (DE)",
+        "subCode": "BE",
+        "subLabel": "Canton BE"
+      }
+    },
+    {
+      "id": "CH-CHE181676940",
+      "country": "CH",
+      "countryName": "Suisse",
+      "name": "Schreineratelier Bucher GmbH",
+      "registrationNumber": "CHE-181.676.940",
+      "incorporationDate": "2026-12-31",
+      "legalForm": "Sàrl / GmbH",
+      "shareCapital": 20000,
+      "activity": "Die Gesellschaft bezweckt das Ausführen von Restaurationsarbeiten als Schreiner, allgemeine Schreinerarbeiten, das Erbringen von Dienstleistungen im Zusammenhang mit diesen Arbeiten sowie den Handel mit Produkten und Materialien für diese Tätigkeit. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Sicherheiten für Verbindlichkeiten verbundener Gesellschaften abgeben.",
+      "address": "Meierhöfliring 10, 6017 Ruswil",
+      "city": "Ruswil",
+      "postalCode": "6017",
+      "canton": "LU",
+      "dirigeants": [
+        {
+          "name": "Adrian Bucher",
+          "firstName": "Adrian",
+          "lastName": "Bucher",
+          "role": "Associé-Gérant (Direction)",
+          "isPrimary": true
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "FOSC / SHAB (Registre du Commerce Suisse)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2027-01-01T12:16:57.649Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Immobilier (Propre Compte)",
+      "website": null,
+      "websiteStatus": "Pas de site web officiel détecté",
+      "domain": null,
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": null,
+      "phoneSource": "Non renseigné au registre ou sur le site",
+      "cfo": {
+        "name": "X",
+        "role": "Non renseigné",
+        "isEstimated": false,
+        "linkedinSearchUrl": null
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=Schreineratelier%20Bucher%20Suisse",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Adrian%20Bucher%20Suisse",
+      "northDataUrl": "https://www.northdata.fr/Schreineratelier%20Bucher%20GmbH%2C%20Ruswil/CHE-181.676.940",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 60,
+        "level": "medium",
+        "label": "Moyenne (Dirigeant certifié)",
+        "color": "amber",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Aucun site web actif détecté",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 60,
+      "enrichedAt": "2027-01-01T12:16:57.757Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Immobilier (Propre Compte)",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 90,
+        "badge": "💱 Fort Potentiel FX (CHF/EUR/USD)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "CHF",
+          "EUR",
+          "USD",
+          "CNY",
+          "GBP"
+        ],
+        "reasons": [
+          "Société suisse (compte principal CHF) avec flux fournisseurs/clients naturels en Zone Euro (EUR)",
+          "Activité d'Import-Export / Négoce international : paiements fournisseurs récurrents en USD, EUR, GBP ou CNY"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "CH_DE",
+        "regionLabel": "Suisse Alémanique (DE)",
+        "subCode": "LU",
+        "subLabel": "Canton LU"
+      }
+    },
+    {
+      "id": "CH-CHE180301294",
+      "country": "CH",
+      "countryName": "Suisse",
+      "name": "ArZ Reinigung GmbH",
+      "registrationNumber": "CHE-180.301.294",
+      "incorporationDate": "2026-12-31",
+      "legalForm": "Sàrl / GmbH",
+      "shareCapital": 20000,
+      "activity": "Zweck der Gesellschaft ist die Erbringung von Reinigungs- und Hauswartungsdienstleistungen aller Art, insbesondere die Reinigung, Pflege und Betreuung von Wohn- und Geschäftsliegenschaften, Büros, Gewerberäumen und Gebäuden sowie die Ausführung von Unterhalts-, Gebäude- und Umgebungsarbeiten und sämtlicher damit zusammenhängender Dienstleistungen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten, sich an anderen Unternehmen beteiligen, Grundeigentum erwerben, halten, verwalten, belasten und veräussern sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen oder geeignet sind, dessen Erreichung zu fördern.",
+      "address": "Aefligenstrasse 36, 3312 Fraubrunnen",
+      "city": "Fraubrunnen",
+      "postalCode": "3312",
+      "canton": "BE",
+      "dirigeants": [
+        {
+          "name": "Arben Zenelji",
+          "firstName": "Arben",
+          "lastName": "Zenelji",
+          "role": "Président de la Direction (Associé-Gérant)",
+          "isPrimary": true
+        },
+        {
+          "name": "Nebahate Zenelji",
+          "firstName": "Nebahate",
+          "lastName": "Zenelji",
+          "role": "Associé-Gérant (Direction)",
+          "isPrimary": false
+        }
+      ],
+      "corporateLinks": [],
+      "internationalLinks": [],
+      "source": "FOSC / SHAB (Registre du Commerce Suisse)",
+      "crmStatus": "new",
+      "crmNotes": "",
+      "crmAssignedTo": null,
+      "lastContactedAt": null,
+      "createdAt": "2027-01-01T12:16:56.962Z",
+      "incorporationYear": "2026",
+      "activityCategory": "Santé & Médical",
+      "website": "https://arz-reinigung.ch",
+      "websiteStatus": "Certifié SSL & Contenu Vérifié",
+      "domain": "arz-reinigung.ch",
+      "emails": [],
+      "bestEmail": null,
+      "emailSource": "Non communiqué aux registres publics",
+      "phone": "+41 76 524 05 85",
+      "phoneSource": "Site internet officiel (arz-reinigung.ch)",
+      "cfo": {
+        "name": "Nebahate Zenelji",
+        "role": "Associé-Gérant (Direction)",
+        "isEstimated": false,
+        "linkedinSearchUrl": "https://www.linkedin.com/search/results/people/?keywords=Nebahate%20Zenelji%20ArZ%20Reinigung"
+      },
+      "linkedinCompanyUrl": "https://www.linkedin.com/search/results/companies/?keywords=ArZ%20Reinigung%20Suisse",
+      "linkedinDirigeantUrl": "https://www.linkedin.com/search/results/people/?keywords=Arben%20Zenelji%20Suisse",
+      "northDataUrl": "https://www.northdata.fr/ArZ%20Reinigung%20GmbH%2C%20Fraubrunnen/CHE-180.301.294",
+      "isCrossBorder": false,
+      "hasDigitalPresence": true,
+      "safety": {
+        "score": 85,
+        "level": "high",
+        "label": "Élevée (Prêt à prospecter)",
+        "color": "emerald",
+        "breakdown": [
+          {
+            "label": "Immatriculation officielle RCS / FOSC",
+            "pts": 30,
+            "ok": true
+          },
+          {
+            "label": "Dirigeant (Personne Physique) certifié au registre",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Site web officiel actif & anti-homonyme vérifié",
+            "pts": 25,
+            "ok": true
+          },
+          {
+            "label": "Serveur mail non vérifié",
+            "pts": 0,
+            "ok": false
+          },
+          {
+            "label": "Empreinte LinkedIn dirigeant vérifiable",
+            "pts": 5,
+            "ok": true
+          }
+        ]
+      },
+      "confidenceScore": 85,
+      "enrichedAt": "2027-01-01T12:16:57.542Z",
+      "compliance": {
+        "status": "eligible",
+        "badge": "🟢 Éligible Revolut",
+        "tag": "🟢 Industrie Supportée",
+        "industry": "Santé & Médical",
+        "color": "emerald",
+        "reason": "Activité commerciale ou de services B2B/B2C conforme à la politique d'acceptation Revolut Business (aucune activité sur la liste Unsupported Industries et aucune gestion de fonds clients tiers).",
+        "isEligible": true
+      },
+      "fxPotential": {
+        "level": "high",
+        "score": 80,
+        "badge": "💱 Fort Potentiel FX (CHF/EUR/USD)",
+        "shortBadge": "💱 Fort Potentiel FX",
+        "currencies": [
+          "CHF",
+          "EUR",
+          "USD"
+        ],
+        "reasons": [
+          "Société suisse (compte principal CHF) avec flux fournisseurs/clients naturels en Zone Euro (EUR)",
+          "Industrie & Ingénierie : approvisionnement en composants/équipements sur les marchés internationaux"
+        ]
+      },
+      "geoZone": {
+        "regionCode": "CH_DE",
+        "regionLabel": "Suisse Alémanique (DE)",
+        "subCode": "BE",
+        "subLabel": "Canton BE"
+      }
+    },
+    {
       "id": "CH-CHE347991004",
       "country": "CH",
       "countryName": "Suisse",
@@ -37,7 +402,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T12:00:05.713Z",
+      "createdAt": "2027-01-01T12:16:55.846Z",
       "incorporationYear": "2026",
       "activityCategory": "Immobilier (Propre Compte)",
       "website": "https://armanu.ch",
@@ -93,7 +458,7 @@
         ]
       },
       "confidenceScore": 85,
-      "enrichedAt": "2026-12-31T12:00:06.264Z",
+      "enrichedAt": "2027-01-01T12:16:56.313Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -123,7 +488,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "SZ",
         "subLabel": "Canton SZ"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.319Z"
     },
     {
       "id": "CH-CHE437720496",
@@ -164,7 +530,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T12:00:05.381Z",
+      "createdAt": "2027-01-01T12:16:55.629Z",
       "incorporationYear": "2026",
       "activityCategory": "Services B2B",
       "website": null,
@@ -220,7 +586,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T12:00:05.555Z",
+      "enrichedAt": "2027-01-01T12:16:55.740Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -253,7 +619,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "ZG",
         "subLabel": "Canton ZG"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.319Z"
     },
     {
       "id": "CH-CHE132414062",
@@ -285,7 +652,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T12:00:05.073Z",
+      "createdAt": "2027-01-01T12:16:55.402Z",
       "incorporationYear": "2026",
       "activityCategory": "Tech & Logiciel",
       "website": null,
@@ -341,7 +708,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T12:00:05.223Z",
+      "enrichedAt": "2027-01-01T12:16:55.521Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -373,7 +740,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "GL",
         "subLabel": "Canton GL"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.319Z"
     },
     {
       "id": "CH-CHE234325010",
@@ -412,7 +780,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T12:00:01.160Z",
+      "createdAt": "2027-01-01T12:16:52.935Z",
       "incorporationYear": "2026",
       "activityCategory": "Holding & Participations",
       "website": null,
@@ -468,7 +836,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T12:00:04.916Z",
+      "enrichedAt": "2027-01-01T12:16:55.294Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -499,7 +867,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "SZ",
         "subLabel": "Canton SZ"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "CH-CHE432631230",
@@ -540,7 +909,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T12:00:00.826Z",
+      "createdAt": "2027-01-01T12:16:56.747Z",
       "incorporationYear": "2026",
       "activityCategory": "Santé & Médical",
       "website": null,
@@ -596,7 +965,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T12:00:00.999Z",
+      "enrichedAt": "2027-01-01T12:16:56.854Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -627,7 +996,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "ZG",
         "subLabel": "Canton ZG"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.319Z"
     },
     {
       "id": "CH-CHE489421799",
@@ -659,7 +1029,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T12:00:00.488Z",
+      "createdAt": "2027-01-01T12:16:46.584Z",
       "incorporationYear": "2026",
       "activityCategory": "Restauration & Hôtellerie",
       "website": null,
@@ -715,7 +1085,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T12:00:00.660Z",
+      "enrichedAt": "2027-01-01T12:16:46.701Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -746,7 +1116,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "SG",
         "subLabel": "Canton SG"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "CH-CHE461267899",
@@ -792,7 +1163,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:58.036Z",
+      "createdAt": "2027-01-01T12:16:51.492Z",
       "incorporationYear": "2026",
       "activityCategory": "Services B2B",
       "website": null,
@@ -848,7 +1219,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T12:00:00.331Z",
+      "enrichedAt": "2027-01-01T12:16:52.828Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -877,7 +1248,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "BE",
         "subLabel": "Canton BE"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "CH-CHE299892834",
@@ -930,7 +1302,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:57.542Z",
+      "createdAt": "2027-01-01T12:16:50.999Z",
       "incorporationYear": "2026",
       "activityCategory": "Holding & Participations",
       "website": null,
@@ -986,7 +1358,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:57.879Z",
+      "enrichedAt": "2027-01-01T12:16:51.385Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -1017,7 +1389,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "BE",
         "subLabel": "Canton BE"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "CH-CHE491972092",
@@ -1056,7 +1429,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:57.048Z",
+      "createdAt": "2027-01-01T12:16:50.671Z",
       "incorporationYear": "2026",
       "activityCategory": "Consulting & Conseil",
       "website": null,
@@ -1112,7 +1485,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:57.224Z",
+      "enrichedAt": "2027-01-01T12:16:50.784Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1142,7 +1515,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "SG",
         "subLabel": "Canton SG"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "CH-CHE275993516",
@@ -1183,7 +1557,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:56.825Z",
+      "createdAt": "2027-01-01T12:16:50.454Z",
       "incorporationYear": "2026",
       "activityCategory": "Immobilier (Propre Compte)",
       "website": null,
@@ -1239,7 +1613,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:56.891Z",
+      "enrichedAt": "2027-01-01T12:16:50.564Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1271,7 +1645,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "SG",
         "subLabel": "Canton SG"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "CH-CHE419536026",
@@ -1310,7 +1685,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:55.698Z",
+      "createdAt": "2027-01-01T12:16:48.662Z",
       "incorporationYear": "2026",
       "activityCategory": "Consulting & Conseil",
       "website": null,
@@ -1366,7 +1741,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:56.668Z",
+      "enrichedAt": "2027-01-01T12:16:49.302Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1396,7 +1771,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "SG",
         "subLabel": "Canton SG"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "CH-CHE230103551",
@@ -1452,7 +1828,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:52.876Z",
+      "createdAt": "2027-01-01T12:16:44.497Z",
       "incorporationYear": "2026",
       "activityCategory": "Consulting & Conseil",
       "website": null,
@@ -1508,7 +1884,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:55.539Z",
+      "enrichedAt": "2027-01-01T12:16:46.476Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1539,7 +1915,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "BS",
         "subLabel": "Canton BS"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "CH-CHE326212918",
@@ -1587,7 +1964,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:52.526Z",
+      "createdAt": "2027-01-01T12:16:48.021Z",
       "incorporationYear": "2026",
       "activityCategory": "Santé & Médical",
       "website": null,
@@ -1643,7 +2020,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:52.716Z",
+      "enrichedAt": "2027-01-01T12:16:48.447Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1675,7 +2052,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "SG",
         "subLabel": "Canton SG"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "CH-CHE300902967",
@@ -1738,7 +2116,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:52.193Z",
+      "createdAt": "2027-01-01T12:16:46.809Z",
       "incorporationYear": "2026",
       "activityCategory": "Tech & Logiciel",
       "website": null,
@@ -1794,7 +2172,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:52.368Z",
+      "enrichedAt": "2027-01-01T12:16:47.914Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1826,7 +2204,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "SG",
         "subLabel": "Canton SG"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "CH-CHE489704582",
@@ -1858,7 +2237,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:47.500Z",
+      "createdAt": "2027-01-01T12:16:40.602Z",
       "incorporationYear": "2026",
       "activityCategory": "Consulting & Conseil",
       "website": null,
@@ -1914,7 +2293,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:52.035Z",
+      "enrichedAt": "2027-01-01T12:16:44.390Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -1944,7 +2323,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "AI",
         "subLabel": "Canton AI"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "CH-CHE448174764",
@@ -2225,7 +2605,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:42.405Z",
+      "createdAt": "2027-01-01T12:16:49.409Z",
       "incorporationYear": "2026",
       "activityCategory": "Holding & Participations",
       "website": null,
@@ -2281,7 +2661,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:42.709Z",
+      "enrichedAt": "2027-01-01T12:16:50.239Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -2311,7 +2691,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "BE",
         "subLabel": "Canton BE"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "CH-CHE382388350",
@@ -2483,7 +2864,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:39.805Z",
+      "createdAt": "2027-01-01T12:16:48.555Z",
       "incorporationYear": "2026",
       "activityCategory": "Consulting & Conseil",
       "website": null,
@@ -2539,7 +2920,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:39.805Z",
+      "enrichedAt": "2027-01-01T12:16:48.555Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -2571,7 +2952,8 @@
         "regionLabel": "Suisse Alémanique (DE)",
         "subCode": "GR",
         "subLabel": "Canton GR"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134641455",
@@ -2602,7 +2984,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:37.048Z",
+      "createdAt": "2027-01-01T12:16:38.644Z",
       "incorporationYear": "2026",
       "activityCategory": "Holding & Participations",
       "website": "https://yc-capital.fr",
@@ -2671,7 +3053,7 @@
         ]
       },
       "confidenceScore": 100,
-      "enrichedAt": "2026-12-31T11:59:38.551Z",
+      "enrichedAt": "2027-01-01T12:16:39.707Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -2699,7 +3081,8 @@
         "regionLabel": "Île-de-France (Paris & RP)",
         "subCode": "94",
         "subLabel": "Dépt 94"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134291293",
@@ -2730,7 +3113,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:33.363Z",
+      "createdAt": "2027-01-01T12:16:35.116Z",
       "incorporationYear": "2026",
       "activityCategory": "Services B2B",
       "website": null,
@@ -2786,7 +3169,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:35.516Z",
+      "enrichedAt": "2027-01-01T12:16:37.689Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -2813,7 +3196,8 @@
         "regionLabel": "Grand Ouest & Centre",
         "subCode": "85",
         "subLabel": "Dépt 85"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134763820",
@@ -2844,7 +3228,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:30.539Z",
+      "createdAt": "2027-01-01T12:16:33.097Z",
       "incorporationYear": "2026",
       "activityCategory": "BTP & Construction",
       "website": null,
@@ -2900,7 +3284,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:33.363Z",
+      "enrichedAt": "2027-01-01T12:16:35.116Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -2927,7 +3311,8 @@
         "regionLabel": "Île-de-France (Paris & RP)",
         "subCode": "78",
         "subLabel": "Dépt 78"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134568765",
@@ -2963,15 +3348,28 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:28.065Z",
+      "createdAt": "2027-01-01T12:16:30.991Z",
       "incorporationYear": "2026",
       "activityCategory": "Industrie & Ingénierie",
       "website": "https://dscagencement.fr",
       "websiteStatus": "Certifié SSL & Contenu Vérifié",
       "domain": "dscagencement.fr",
-      "emails": [],
-      "bestEmail": null,
-      "emailSource": "Non communiqué aux registres publics",
+      "emails": [
+        {
+          "email": "ludovic.grigihamelinsebastien@dscagencement.fr",
+          "type": "Nominatif Dirigeant (MX vérifié)",
+          "confidence": 90,
+          "recommended": true
+        },
+        {
+          "email": "contact@dscagencement.fr",
+          "type": "Standard Direction (MX vérifié)",
+          "confidence": 80,
+          "recommended": false
+        }
+      ],
+      "bestEmail": "ludovic.grigihamelinsebastien@dscagencement.fr",
+      "emailSource": "Serveur Mail MX Actif (dscagencement.fr)",
       "phone": null,
       "phoneSource": "Non renseigné au registre ou sur le site",
       "cfo": {
@@ -2986,7 +3384,7 @@
       "isCrossBorder": false,
       "hasDigitalPresence": true,
       "safety": {
-        "score": 85,
+        "score": 100,
         "level": "high",
         "label": "Élevée (Prêt à prospecter)",
         "color": "emerald",
@@ -3007,9 +3405,9 @@
             "ok": true
           },
           {
-            "label": "Serveur mail non vérifié",
-            "pts": 0,
-            "ok": false
+            "label": "Serveur de messagerie MX opérationnel",
+            "pts": 15,
+            "ok": true
           },
           {
             "label": "Empreinte LinkedIn dirigeant vérifiable",
@@ -3018,8 +3416,8 @@
           }
         ]
       },
-      "confidenceScore": 85,
-      "enrichedAt": "2026-12-31T11:59:30.538Z",
+      "confidenceScore": 100,
+      "enrichedAt": "2027-01-01T12:16:33.096Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -3047,7 +3445,8 @@
         "regionLabel": "Île-de-France (Paris & RP)",
         "subCode": "78",
         "subLabel": "Dépt 78"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134766047",
@@ -3078,7 +3477,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:27.559Z",
+      "createdAt": "2027-01-01T12:16:30.866Z",
       "incorporationYear": "2026",
       "activityCategory": "Holding & Participations",
       "website": null,
@@ -3134,7 +3533,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:28.065Z",
+      "enrichedAt": "2027-01-01T12:16:30.990Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -3162,7 +3561,8 @@
         "regionLabel": "Île-de-France (Paris & RP)",
         "subCode": "78",
         "subLabel": "Dépt 78"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134349034",
@@ -3193,7 +3593,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:27.491Z",
+      "createdAt": "2027-01-01T12:16:30.746Z",
       "incorporationYear": "2026",
       "activityCategory": "Holding & Participations",
       "website": null,
@@ -3249,7 +3649,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:27.558Z",
+      "enrichedAt": "2027-01-01T12:16:30.865Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -3277,7 +3677,8 @@
         "regionLabel": "Île-de-France (Paris & RP)",
         "subCode": "75",
         "subLabel": "Dépt 75"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134488519",
@@ -3308,7 +3709,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:25.226Z",
+      "createdAt": "2027-01-01T12:16:29.343Z",
       "incorporationYear": "2026",
       "activityCategory": "Commerce & E-Commerce",
       "website": null,
@@ -3364,7 +3765,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:26.730Z",
+      "enrichedAt": "2027-01-01T12:16:30.012Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -3394,7 +3795,8 @@
         "regionLabel": "Île-de-France (Paris & RP)",
         "subCode": "75",
         "subLabel": "Dépt 75"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134363738",
@@ -3430,7 +3832,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:23.189Z",
+      "createdAt": "2027-01-01T12:16:27.431Z",
       "incorporationYear": "2026",
       "activityCategory": "Services B2B",
       "website": null,
@@ -3486,7 +3888,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:24.390Z",
+      "enrichedAt": "2027-01-01T12:16:28.631Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -3514,7 +3916,8 @@
         "regionLabel": "Nord & Grand Est",
         "subCode": "68",
         "subLabel": "Dépt 68"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134335181",
@@ -3545,7 +3948,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:23.188Z",
+      "createdAt": "2027-01-01T12:16:27.430Z",
       "incorporationYear": "2026",
       "activityCategory": "Industrie & Ingénierie",
       "website": null,
@@ -3601,7 +4004,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:23.189Z",
+      "enrichedAt": "2027-01-01T12:16:27.430Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -3631,7 +4034,8 @@
         "regionLabel": "Nord & Grand Est",
         "subCode": "68",
         "subLabel": "Dépt 68"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134055292",
@@ -3667,7 +4071,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:21.782Z",
+      "createdAt": "2027-01-01T12:16:26.431Z",
       "incorporationYear": "2026",
       "activityCategory": "Import / Export",
       "website": "https://tekora-materiaux.com",
@@ -3736,7 +4140,7 @@
         ]
       },
       "confidenceScore": 100,
-      "enrichedAt": "2026-12-31T11:59:23.188Z",
+      "enrichedAt": "2027-01-01T12:16:27.430Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -3768,7 +4172,8 @@
         "regionLabel": "Nord & Grand Est",
         "subCode": "68",
         "subLabel": "Dépt 68"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134277227",
@@ -3799,15 +4204,28 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:18.792Z",
+      "createdAt": "2027-01-01T12:16:23.724Z",
       "incorporationYear": "2026",
       "activityCategory": "Industrie & Ingénierie",
       "website": "https://plasminnov.com",
       "websiteStatus": "Certifié SSL & Contenu Vérifié",
       "domain": "plasminnov.com",
-      "emails": [],
-      "bestEmail": null,
-      "emailSource": "Non communiqué aux registres publics",
+      "emails": [
+        {
+          "email": "guillaume.suray@plasminnov.com",
+          "type": "Nominatif Dirigeant (MX vérifié)",
+          "confidence": 90,
+          "recommended": true
+        },
+        {
+          "email": "contact@plasminnov.com",
+          "type": "Standard Direction (MX vérifié)",
+          "confidence": 80,
+          "recommended": false
+        }
+      ],
+      "bestEmail": "guillaume.suray@plasminnov.com",
+      "emailSource": "Serveur Mail MX Actif (plasminnov.com)",
       "phone": null,
       "phoneSource": "Non renseigné au registre ou sur le site",
       "cfo": {
@@ -3822,7 +4240,7 @@
       "isCrossBorder": false,
       "hasDigitalPresence": true,
       "safety": {
-        "score": 85,
+        "score": 100,
         "level": "high",
         "label": "Élevée (Prêt à prospecter)",
         "color": "emerald",
@@ -3843,9 +4261,9 @@
             "ok": true
           },
           {
-            "label": "Serveur mail non vérifié",
-            "pts": 0,
-            "ok": false
+            "label": "Serveur de messagerie MX opérationnel",
+            "pts": 15,
+            "ok": true
           },
           {
             "label": "Empreinte LinkedIn dirigeant vérifiable",
@@ -3854,8 +4272,8 @@
           }
         ]
       },
-      "confidenceScore": 85,
-      "enrichedAt": "2026-12-31T11:59:21.782Z",
+      "confidenceScore": 100,
+      "enrichedAt": "2027-01-01T12:16:26.430Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -3885,7 +4303,8 @@
         "regionLabel": "Nord & Grand Est",
         "subCode": "68",
         "subLabel": "Dépt 68"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134480508",
@@ -3921,7 +4340,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:17.741Z",
+      "createdAt": "2027-01-01T12:16:23.005Z",
       "incorporationYear": "2026",
       "activityCategory": "BTP & Construction",
       "website": null,
@@ -3977,7 +4396,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:18.791Z",
+      "enrichedAt": "2027-01-01T12:16:23.723Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -4007,7 +4426,8 @@
         "regionLabel": "Nord & Grand Est",
         "subCode": "68",
         "subLabel": "Dépt 68"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134546399",
@@ -4043,7 +4463,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:17.676Z",
+      "createdAt": "2027-01-01T12:16:22.970Z",
       "incorporationYear": "2026",
       "activityCategory": "Services B2B",
       "website": null,
@@ -4099,7 +4519,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:17.741Z",
+      "enrichedAt": "2027-01-01T12:16:23.004Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -4126,7 +4546,8 @@
         "regionLabel": "Nouvelle-Aquitaine",
         "subCode": "64",
         "subLabel": "Dépt 64"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134776541",
@@ -4162,7 +4583,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:16.831Z",
+      "createdAt": "2027-01-01T12:16:22.452Z",
       "incorporationYear": "2026",
       "activityCategory": "Holding & Participations",
       "website": null,
@@ -4218,7 +4639,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:17.675Z",
+      "enrichedAt": "2027-01-01T12:16:22.969Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -4247,7 +4668,8 @@
         "regionLabel": "Grand Ouest & Centre",
         "subCode": "61",
         "subLabel": "Dépt 61"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134470806",
@@ -4278,7 +4700,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:13.710Z",
+      "createdAt": "2027-01-01T12:16:20.184Z",
       "incorporationYear": "2026",
       "activityCategory": "Commerce & E-Commerce",
       "website": "https://luxuryvape.fr",
@@ -4347,7 +4769,7 @@
         ]
       },
       "confidenceScore": 100,
-      "enrichedAt": "2026-12-31T11:59:14.717Z",
+      "enrichedAt": "2027-01-01T12:16:21.280Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -4376,7 +4798,8 @@
         "regionLabel": "Grand Ouest & Centre",
         "subCode": "37",
         "subLabel": "Dépt 37"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134293604",
@@ -4412,7 +4835,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:13.637Z",
+      "createdAt": "2027-01-01T12:16:20.061Z",
       "incorporationYear": "2026",
       "activityCategory": "Restauration & Hôtellerie",
       "website": null,
@@ -4468,7 +4891,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:13.710Z",
+      "enrichedAt": "2027-01-01T12:16:20.181Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -4498,7 +4921,8 @@
         "regionLabel": "Occitanie",
         "subCode": "34",
         "subLabel": "Dépt 34"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134645613",
@@ -4534,7 +4958,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:13.574Z",
+      "createdAt": "2027-01-01T12:16:20.032Z",
       "incorporationYear": "2026",
       "activityCategory": "Holding & Participations",
       "website": null,
@@ -4590,7 +5014,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:13.637Z",
+      "enrichedAt": "2027-01-01T12:16:20.060Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -4619,7 +5043,8 @@
         "regionLabel": "Occitanie",
         "subCode": "34",
         "subLabel": "Dépt 34"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134513266",
@@ -4650,7 +5075,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:11.491Z",
+      "createdAt": "2027-01-01T12:16:18.373Z",
       "incorporationYear": "2026",
       "activityCategory": "Consulting & Conseil",
       "website": null,
@@ -4706,7 +5131,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:13.573Z",
+      "enrichedAt": "2027-01-01T12:16:20.032Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -4734,7 +5159,8 @@
         "regionLabel": "Occitanie",
         "subCode": "31",
         "subLabel": "Dépt 31"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134302124",
@@ -4775,7 +5201,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:09.171Z",
+      "createdAt": "2027-01-01T12:16:17.015Z",
       "incorporationYear": "2026",
       "activityCategory": "Transport & Logistique",
       "website": null,
@@ -4831,7 +5257,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:11.490Z",
+      "enrichedAt": "2027-01-01T12:16:18.372Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -4858,7 +5284,8 @@
         "regionLabel": "Grand Ouest & Centre",
         "subCode": "28",
         "subLabel": "Dépt 28"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134352517",
@@ -4899,7 +5326,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:08.238Z",
+      "createdAt": "2027-01-01T12:16:16.592Z",
       "incorporationYear": "2026",
       "activityCategory": "Services B2B",
       "website": null,
@@ -4955,7 +5382,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:08.756Z",
+      "enrichedAt": "2027-01-01T12:16:16.624Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -4982,7 +5409,8 @@
         "regionLabel": "PACA & Côte d'Azur",
         "subCode": "13",
         "subLabel": "Dépt 13"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134593276",
@@ -5018,7 +5446,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:00.591Z",
+      "createdAt": "2027-01-01T12:16:13.389Z",
       "incorporationYear": "2026",
       "activityCategory": "Marketing & Com",
       "website": null,
@@ -5074,7 +5502,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:07.250Z",
+      "enrichedAt": "2027-01-01T12:16:15.638Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -5101,7 +5529,8 @@
         "regionLabel": "PACA & Côte d'Azur",
         "subCode": "13",
         "subLabel": "Dépt 13"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134649680",
@@ -5132,7 +5561,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:59:00.525Z",
+      "createdAt": "2027-01-01T12:16:13.359Z",
       "incorporationYear": "2026",
       "activityCategory": "Consulting & Conseil",
       "website": null,
@@ -5188,7 +5617,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:00.590Z",
+      "enrichedAt": "2027-01-01T12:16:13.388Z",
       "compliance": {
         "status": "eligible",
         "badge": "🟢 Éligible Revolut",
@@ -5216,7 +5645,8 @@
         "regionLabel": "PACA & Côte d'Azur",
         "subCode": "13",
         "subLabel": "Dépt 13"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "FR-134568955",
@@ -5252,7 +5682,7 @@
       "crmNotes": "",
       "crmAssignedTo": null,
       "lastContactedAt": null,
-      "createdAt": "2026-12-31T11:58:59.982Z",
+      "createdAt": "2027-01-01T12:16:13.199Z",
       "incorporationYear": "2026",
       "activityCategory": "Holding & Participations",
       "website": null,
@@ -5308,7 +5738,7 @@
         ]
       },
       "confidenceScore": 60,
-      "enrichedAt": "2026-12-31T11:59:00.510Z",
+      "enrichedAt": "2027-01-01T12:16:13.342Z",
       "compliance": {
         "status": "conditional",
         "badge": "🟡 Éligible (KYB Renforcé)",
@@ -5338,7 +5768,8 @@
         "regionLabel": "PACA & Côte d'Azur",
         "subCode": "06",
         "subLabel": "Dépt 06"
-      }
+      },
+      "updatedAt": "2027-01-01T12:16:58.318Z"
     },
     {
       "id": "CH-CHE326006170",
@@ -1063572,6 +1064003,17 @@
   ],
   "syncLogs": [
     {
+      "date": "2027-01-01T12:16:59.032Z",
+      "status": "success",
+      "recordsFetched": 43,
+      "recordsAdded": 3,
+      "recordsUpdated": 40,
+      "totalDatabase": 16279,
+      "durationSeconds": 46.7,
+      "errors": null,
+      "country": "ALL"
+    },
+    {
       "date": "2026-12-31T12:00:07.166Z",
       "status": "success",
       "recordsFetched": 43,
@@ -1063889,27 +1064331,16 @@
       "durationSeconds": 50.2,
       "errors": null,
       "country": "ALL"
-    },
-    {
-      "date": "2026-12-01T22:19:42.584Z",
-      "status": "success",
-      "recordsFetched": 42,
-      "recordsAdded": 25,
-      "recordsUpdated": 17,
-      "totalDatabase": 15403,
-      "durationSeconds": 38.7,
-      "errors": null,
-      "country": "ALL"
     }
   ],
   "lastSync": {
-    "date": "2026-12-31T12:00:07.166Z",
+    "date": "2027-01-01T12:16:59.032Z",
     "status": "success",
     "recordsFetched": 43,
-    "recordsAdded": 43,
-    "recordsUpdated": 0,
-    "totalDatabase": 16276,
-    "durationSeconds": 68,
+    "recordsAdded": 3,
+    "recordsUpdated": 40,
+    "totalDatabase": 16279,
+    "durationSeconds": 46.7,
     "errors": null,
     "country": "ALL"
   },
